@@ -11,11 +11,11 @@ drive_kind:
 rights: public-record
 text:
 retrieved:
-verified: 2026-11-23
+verified: 2026-12-01
 status: superseded
 tags: [finance, employee-contracts, state-required, 2023-2024]
 superseded_by: cpsd-superintendent-contract-collum-fragment-a
-last_check: 2026-11-23
+last_check: 2026-12-01
 fail_since:
 fail_reason:
 ---

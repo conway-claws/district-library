@@ -11,10 +11,10 @@ drive_kind: folder
 rights: public-record
 text:
 retrieved:
-verified: 2026-11-23
+verified: 2026-12-01
 status: current
 tags: [school-board, family-engagement-plan, 2025-2026]
-last_check: 2026-11-23
+last_check: 2026-12-01
 fail_since:
 fail_reason:
 ---
