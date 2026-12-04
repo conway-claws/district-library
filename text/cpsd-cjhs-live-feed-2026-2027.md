@@ -2133,3 +2133,119 @@ Just a friendly reminder to grab any dishes or items you brought for our Thanksg
 Conway 8th Grade Basketball Jamboree
 Tickets can be purchased at https://gofan.co/event/6970459?schoolId=AR4663
 
+### 2026-11-30 · Conway Junior High (id 13165782)
+
+Dear Parents,Here are the important CJHS updates and announcements for the upcoming week.Link to Announcements: https://docs.google.com/document/d/1QS3gQyOpt0Bqqbk4PwislhZhA94dERIWr7XeCh6JJjo/edit?usp=sharing
+
+### 2026-11-30 · Conway Junior High (id 13862993)
+
+Here’s what’s happening this week at CJHS! Check out our Wampus Cats in action as they compete in basketball, wrestling, bowling, and swim & dive. Good luck to all of our athletes this week! 💙Go Cats!
+
+### 2026-11-30 · Conway Junior High (id 13936091)
+
+Dear Students,Here are the important CJHS updates and announcements for the day.Link to Announcements: https://docs.google.com/document/d/1iZFTc4zNO3M0DJeR_06mEAFfO5Jqzxu9GCoOkKRnIc0/edit?usp=sharing
+
+### 2026-11-30 · Conway Junior High (id 13943861)
+
+We are excited to recognize our amazing All-Star Cats for exemplifying our character word of the month for November: KINDNESS!
+
+These students demonstrate kindness through their actions, words, and the way they treat others each day. Whether it's lending a helping hand, showing compassion, including others, or offering words of encouragement, they remind us that even the smallest acts of kindness can make a BIG difference!
+
+Please join us in congratulating our November Character Word of the Month recipients! We are so proud of these students for being positive role models and helping make Conway Junior High campus a place where everyone feels valued, welcomed, and supported.
+
+### 2026-11-30 · Conway Athletics (id 13951553)
+
+Big night on the court! CJHS Boys Basketball sweeps Lake Hamilton. 🏀💪
+
+### 2026-12-01 · Conway Athletics (id 13952260)
+
+Tough losses for our CJHS Lady Cats last night against Lake Hamilton. Both 8th and 9th grade came up short, with the 8th grade battling into double overtime. Proud of the fight and heart these girls showed! Keep your heads up, Lady Cats! 💙🏀
+
+### 2026-12-01 · Conway Junior High (id 13944747)
+
+Dear Students,Here are the important CJHS updates and announcements for the day.Link to Announcements: https://docs.google.com/document/d/1iZFTc4zNO3M0DJeR_06mEAFfO5Jqzxu9GCoOkKRnIc0/edit?usp=sharing
+
+### 2026-12-01 · Conway Public Schools (id 13965172)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-01 · Conway Athletics (id 13965814)
+
+CJHS 9th grade girls take down Marion tonight with a big win, 60-8! What a game! Way to play hard, work together, and represent CJHS!
+
+GO LADY CATS!!! 💙🐾🔥
+
+### 2026-12-02 · Conway Junior High (id 13944767)
+
+Dear Students,Here are the important CJHS updates and announcements for the day.Link to Announcements: https://docs.google.com/document/d/1iZFTc4zNO3M0DJeR_06mEAFfO5Jqzxu9GCoOkKRnIc0/edit?usp=sharing
+
+### 2026-12-02 · Conway Junior High (id 13971806)
+
+✨ Join us for A Season of Light! ✨
+
+The Conway Choirs invite you to an evening filled with wonder, joy, peace, and music as we celebrate the beauty of the holiday season. 🎶
+
+📅 December 14, 2026
+⏰ 7:00 PM
+📍 Conway High School Auditorium
+
+We hope you’ll join us for a beautiful evening of music and holiday cheer! ❤️
+
+### 2026-12-02 · Conway Athletics (id 13977825)
+
+Come on out and support your favorite bowler Thursday at Conway Family Bowl as we take on the Vilonia Eagles in our first match of the season! 🎳🚾
+
+### 2026-12-03 · Conway Junior High (id 13980656)
+
+Dear families,We’re thrilled to announce our upcoming trip to Greece in Summer 2028, and your student is invited! This life-changing experience will help students build confidence, independence, and global perspective. We’re holding a one-time informational meeting to share everything you need to know—and spots on this trip are limited:👉 Find meeting info and RSVP here: https://rsvp.eftours.com/9ende32Why attend?- Learn how to save $250 with early enrollment.- Get first access to limited spots.- Learn about what we’ll see and do, academic opportunities, trip cost, and more.In the meantime, please visit EF’s website to get answers to common parent questions. EF Tours is our trusted travel partner, and they have 60 years of experience helping students explore the world safely and affordably.I hope to see you there and look forward to sharing how this trip can be a powerful and unforgettable chapter in your child’s life!Best,Victoria JuarezCJHS English 9501-712-0909juarezv@conwayschools.info
+
+### 2026-12-03 · Conway Junior High (id 13975365)
+
+Dear Students,Here are the important CJHS updates and announcements for the day.Link to Announcements: https://docs.google.com/document/d/1iZFTc4zNO3M0DJeR_06mEAFfO5Jqzxu9GCoOkKRnIc0/edit?usp=sharing
+
+### 2026-12-03 · Marcus Kordsmeier (id 13985816)
+
+For: Any 8th-11th Grade Boys and Girls interested in Spring Tryouts for next year’s(‘27-’28)
+ Conway Golf Team 
+
+Mandatory Participant Tryout Information Meeting
+(Prior to the actual tryout -at the schools)
+During WIN TIME
+This will be scheduled in the spring semester (Feb/March). Check for announcements, athletics website Tryout Tab or the Conway Athletic Social Media pages for more details. 
+https://www.conwaywampuscats.com/
+
+Participant requirements:(Prior to trying out)
+
+Enrolled in Conway Schools 
+https://www.conwayschools.org/page/newregistration/
+
+Current Physical https://5starassets.blob.core.windows.net/multi-media/2482279/hub/Physical%20(1).pdf
+
+Updated Dragonfly Account https://www.dragonflymax.com/
+
+
+For any Questions contact Coach Kordsmeier 
+kordsmeierm@conwayschools.info
+
+### 2026-12-03 · Jennifer Dozler (id 13990862)
+
+We have loved seeing everyone showing off their festive attire! Just a friendly reminder that tomorrow, instead of College and Career Friday, it’s Festive Friday!
+Wear your most festive outfit and help us continue spreading holiday cheer! We can’t wait to see everyone’s holiday spirit!
+
+### 2026-12-03 · Conway Athletics (id 13991262)
+
+Big win tonight for CJHS 8th grade Lady Cats!! so proud of all their hard work and hustle tonight!🏀💙🚾
+
+### 2026-12-03 · Conway Athletics (id 13991744)
+
+Huge win for the CJHS 8th-grade boys team tonight!!
+

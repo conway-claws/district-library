@@ -943,3 +943,27 @@ Want to be a Wampus Cat and make a real difference for our students? Apply today
 
 December Cheer is Near!
 
+### 2026-11-29 · Theodore Jones Elementary (id 13934939)
+
+🎄 **Happy December!** 🎄
+
+Our December newsletter is here! Please take a few minutes to check out all of the upcoming holiday events, important dates, reminders, and celebrations happening at Theodore Jones Elementary.
+
+📅 **December Newsletter:**  
+https://conwaypublicschools.edurooms.com/newsletters/theodore-jones-elementary/newsletters/december
+
+We have lots of fun planned, and we can't wait to celebrate the season.
+
+### 2026-12-01 · Conway Public Schools (id 13965161)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+

@@ -1813,3 +1813,92 @@ We hope your day is filled with love, laughter, delicious food, and special memo
 
 Happy Thanksgiving from our WCE family to yours!
 
+### 2026-11-27 · Jenna Havlik (id 13932575)
+
+Woodrow Families, this weekend would be a great time to double check that your child’s change of clothes is weather appropriate! No more shorts and tanks in the backpacks! Cooler weather is here to stay! 👖🧥🧦
+
+Reminder: EVERY student, K-4, needs a spare change of clothes in his or her backpack. Also, please remember to label all outer layer clothing, as well as, hats and gloves.
+
+### 2026-11-27 · Woodrow Cummins Elementary (id 13898239)
+
+Check out our Little Cat Chronicle!
+
+### 2026-12-01 · Carolyn Lewis Elementary (id 13950304)
+
+Today, December 1, 2026, WCE ran a lockdown drill. This was only a drill. Our students and staff did an amazing job. We are so proud of our team! We strive everyday to make sure everyone at WCE is safe and prepared. If you have any questions, please do not hesitate to reach out.
+
+### 2026-12-01 · Conway Public Schools (id 13965160)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Woodrow Cummins Elementary (id 13972456)
+
+💙 Happy National Special Education Day! 💙
+
+Today, we celebrate the incredible teachers, paraprofessionals, therapists, and support staff who go above and beyond to make a difference in the lives of our Little Cats!
+
+Your patience, compassion, dedication, and love help every student feel valued, supported, and capable of success.
+
+We are so thankful for everything you do each and every day! You truly make WCE a special place! 💙🐾
+
+#NationalSpecialEducationDay #WCELittleCats #ThankYou
+
+### 2026-12-03 · Woodrow Cummins Elementary (id 13980539)
+
+🎄 Join Us for WCE Christmas Caroling! 🎶
+
+Our Woodrow Cummins staff is spreading Christmas cheer throughout our school zone this Sunday, December 6, from 4:00–6:00 PM, and we'd love for our Little Cats and their families to come enjoy the festivities!
+
+Our staff will be traveling together from stop to stop, sharing Christmas carols and holiday cheer with our WCE community! We invite students and families to choose a stop along our route, bundle up, and enjoy the music as we celebrate this wonderful season together!
+
+🎶 Caroling Stops & Times:
+
+📍 Nantucket Drive — 3:55–4:10 PM
+
+📍 Corner of Wingfoot Cove & Warwick Hills — 4:15–4:30 PM
+
+📍 Centennial Apartments — 4:40–4:55 PM
+
+📍 McNutt Park— 5:05–5:20 PM
+
+📍 Westin Park — 5:30–5:45 PM
+
+📍 Corner of Brush Creek Loop & Spencer Mountain Drive — 5:51–6:01 PM
+
+*Please note that times are approximate as our staff travels between locations.*
+
+We can't wait to see our Little Cats' smiling faces along the way! Pick your favorite stop, bring your Christmas spirit, and enjoy some festive tunes with us!
+
+❤️💚 Merry Christmas from your WCE family!
+
+### 2026-12-03 · Woodrow Cummins Elementary (id 13981231)
+
+Dear WCE Families,We are overwhelmed with gratitude for the incredible generosity and kindness shown by our WCE families through our Substitute Santa Program! Thanks to your willingness to give, all of our students' have currently been assigned to volunteers. Assignment emails have been sent to all volunteers. If you signed up to participate but have not received an email with your assignment or other information, please contact Mrs. Havlik at havlikj@conwayschools.info so she can assist you.We are truly blessed with the most generous, caring, and kindhearted families at WCE! Your willingness to come together to support our Little Cats is what makes our school community so special.Thank you for helping make this Christmas season a little brighter for our students! ❤️🎄With heartfelt appreciation,Mrs. Havlik and Mrs. Brooke Jones
+
+### 2026-12-03 · Woodrow Cummins Elementary (id 13989024)
+
+Dear WCE Families,
+
+Beginning tomorrow, Friday, December 4, our carline gates will not open until 2:40 PM.
+
+We kindly ask that families wait until 2:40 PM to arrive for afternoon carline to help prevent traffic congestion and keep our surrounding roads clear.
+
+Thank you for your understanding and cooperation as we work to keep our dismissal process safe and efficient!
+
+WCE Administration
+
+### 2026-12-03 · Jenna Havlik (id 13991360)
+
+Congratulations to our December Teacher of the Month, Mrs. Brown, and our Employee of the Month, Mr. Jones!! 
+
+We are so blessed by both of you daily and appreciate all you do for WCE students and staff! ❤️
+

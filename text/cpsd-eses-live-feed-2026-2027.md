@@ -716,3 +716,32 @@ Congratulations to Mrs. Henderson, our Ellen Smith Elementary Staff Member of th
 
 Mrs. Henderson helps our students discover the joy of reading. She brings so many of our school events to life and is always looking for new ways to get kids excited to pick up a book. Thank you, Mrs. Henderson, for all the time and care you put into making reading fun for our students!
 
+### 2026-11-29 · Matthew Coatney (id 13934485)
+
+Good morning, ESE Families!I hope you all have had a wonderful Thanksgiving break! We are excited to welcome all of our students back tomorrow. We have several fun events planned over the next three weeks as we wrap up our first semester.Adventure Run – Monday, November 30Tomorrow is our Adventure Run fundraiser celebration! All students will participate in the first portion of the run. Students who met the fundraising goals will move on to the additional activities, while all other students will participate in another activity.Families of students who met the goal to participate in the chalk battle/color run are invited to come watch their students. These students will also need to bring a change of clothes.Adventure Run Schedule:Kindergarten and 1st Grade: 9:00–10:00 a.m.2nd–4th Grade: 10:00–11:00 a.m.All visitors must check in at the front office. A staff member will escort the group down to the course.12 Days of Holiday Fun – Beginning December 3We will kick off our 12 Days of Holiday Fun on Thursday, December 3! These will be fun, festive dress-up days for our students and staff. Participation is completely optional. I have attached the calendar.Classroom Holiday Parties – December 17Classroom holiday parties will take place on Thursday, December 17. Families are invited to attend! We will send out the schedule for classroom parties later this week.We look forward to making these next three weeks fun, memorable, and filled with learning for our students. Thank you for your continued support of Ellen Smith Elementary!Thank you,Ellen Smith Elementary
+
+### 2026-11-29 · Matthew Coatney (id 13936288)
+
+We will have picture retakes this Tuesday, December 1st. Students who were absent on our original picture day will have their pictures taken.If you would like your student to retake their school picture, please notify your child's classroom teacher or the front office so we can ensure they are included in picture retakes.
+
+### 2026-11-30 · Ellen Smith Elementary (id 13948075)
+
+Good afternoon,Come see your child’s artwork portfolio on Artsonia! Here’s where you can connect with their account, if you are not already connected. You can see their new and current artwork throughout the school year: https://www.artsonia.com/connect/Y292BWBRSupport the Art Room with any purchases you make featuring their artwork. Please message through the CPSD app or email Mrs. Kay Barlow at barlowk@conwayschools.info for more information or questions
+
+### 2026-11-30 · Matthew Coatney (id 13950680)
+
+Reminder for tomorrow!
+
+### 2026-12-01 · Conway Public Schools (id 13965165)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+

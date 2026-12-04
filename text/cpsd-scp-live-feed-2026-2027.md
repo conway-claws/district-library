@@ -791,3 +791,70 @@ Our Zoom & Vroom friends celebrated Macy’s Thanksgiving Day Parade preschool-s
 
 From all of us at Sallie Cone Preschool, Happy Thanksgiving! 🧡🦃🍁 We are thankful for our wonderful students and families! 💙🐾
 
+### 2026-11-29 · Marci Martin (id 13893738)
+
+📸 **Fall Picture Reminder!** 🍁
+
+If your child took fall pictures, orders and payments are due **Monday, November 30**, when we return from Thanksgiving Break!
+
+💵 Payments sent to school must be **cash (exact amount) or check**.
+
+Questions, missing order forms, or want to pay by card? Contact Strain Photography at **(501) 358-6150**.
+
+🐾 Thank you, Littlest Cats families! 💙
+
+### 2026-12-01 · Sallie Cone Preschool (id 13952153)
+
+🌎🚀 Our little explorers are reaching for the stars! ⭐🌙
+
+We are learning all about space! The children turned off the lights to explore constellations, matched planets to their names, and practiced writing the names of the planets. 🪐✨
+
+Along the way, they are building:
+🔭 Observation and early science skills
+🧠 Memory and matching skills
+✏️ Letter recognition and early writing skills
+🌟 Focus, attention, and curiosity
+
+So many exciting discoveries happening at Sallie Cone Preschool! 💙🐾
+
+### 2026-12-01 · Conway Public Schools (id 13965158)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Sallie Cone Preschool (id 13952252)
+
+🌟 So much learning happens throughout the day at Sallie Cone Preschool! 💙🐾
+
+Our little learners are working hard, practicing new skills, and growing more independent every day!
+
+🪵 Matching wooden name cards to their corresponding name pictures builds name recognition, letter awareness, and early literacy skills.
+
+🌌 Using hammers to tap chalk and create galaxy-inspired artwork encourages creativity, hand-eye coordination, and fine motor development.
+
+🧥 And proudly zipping up their own jackets builds independence, confidence, and important self-help skills!
+
+Every activity, big or small, is an opportunity to learn, grow, and shine! We are so proud of all the hard work our little learners do each day! 💙🐾✨
+
+### 2026-12-03 · Sallie Cone Preschool (id 13989531)
+
+🎄✨ Save the Date! Holiday Dress-Up Days Are Coming! 🎅❤️
+
+We are excited to celebrate the holiday season at Sallie Cone Preschool with a week of festive dress-up days! 🎁❄️
+
+Mark your calendars for December 14–18, 2026, and get ready for some holiday fun! We can't wait to see our little friends join in the celebrations! ❤️
+
+We will send out another reminder next week so everyone has the details handy. 
+
+Let the holiday fun begin! 🎄☃️💙🐾
+
+Sallie Cone Preschool ❤️
+

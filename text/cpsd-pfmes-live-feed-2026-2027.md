@@ -539,3 +539,25 @@ https://pfme-fundraiser.cacherivercreative.com/shop/Don’t miss out on this opp
 
 🎄 $10 school spirit ornaments! Last day to order! https://pfme-fundraiser.cacherivercreative.com/shop/⁠￼
 
+### 2026-12-01 · Conway Public Schools (id 13965163)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Melissa Spence (id 13978186)
+
+Good evening, Mattison Families!
+Our 12 Days of Festive Fun kicks off tomorrow! We are excited to celebrate the holiday season with our Little Cats and have some special activities and surprises planned along the way.
+🍬 Thursday, December 3 – Candy Cane Lane: Wear red, white, or stripes! Each student will receive a small candy cane.
+✌️ Friday, December 4 – 70th Day of School: We encourage all students to dress in their best 70s attire! We have several groovy activities planned throughout the day to celebrate 70 days of learning and fun at Mattison. Each student will also receive a special groovy goodie bag to celebrate the occasion!
+Please see the attached flyer for the remaining dress-up days. As a reminder, participation is optional, and no special purchases are necessary.
+We look forward to making fun memories with our Little Cats over the next 12 school days!
+

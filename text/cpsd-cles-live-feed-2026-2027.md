@@ -2216,3 +2216,147 @@ We can't wait to see our Little Cats and their families! 💙🐾
 
 #WeAreCLE
 
+### 2026-11-30 · Carolyn Lewis Elementary (id 13816421)
+
+Reminder: CLE Picture Retake/Make-up Day will be Wednesday, December 2, 2026.
+
+### 2026-11-30 · Joshua Smith (id 13899671)
+
+Joshua was recognized for being caring! Mrs. Barnes noticed him helping a friend who was having a hard time! Way to be caring and represent for CLE! 
+#WeAreCLE
+
+### 2026-11-30 · Carolyn Lewis Elementary (id 13887224)
+
+Students learned about the 100th anniversary of the Macy’s Thanksgiving Day Parade and designing their own balloons for a robot parade 🦃🎈 #WeAreCLE
+
+### 2026-11-30 · Carolyn Lewis Elementary (id 13888570)
+
+🎄❤️ DECEMBER 1 – MERRY & BRIGHT DAY! ❤️🎄
+
+Let's kick off our 14 Days of Christmas Fun at CLE!
+
+Tomorrow, wear RED, GREEN, GOLD, OR SILVER and shine bright like the season! ✨
+
+Let's fill our school with Christmas cheer!
+
+Remember to follow school dress code. ❤️💚
+
+### 2026-12-01 · Carolyn Lewis Elementary (id 13888470)
+
+🎄❤️ CHRISTMAS FOOD DRIVE REMINDER! ❤️🎄
+
+Carolyn Lewis Elementary is collecting food donations to support the Wampus Cat Pantry! 🐾
+
+📅 December 1st–9th
+
+We need your help! Please bring the following grade-level items to your child's teacher:
+
+🍎 Donation Items by Grade Level:
+
+Kindergarten: Drink Mix & Mac-N-Cheese
+1st Grade: Stuffing & Brownie Mix
+2nd Grade: Corn Bread & Gravy Mix
+3rd Grade: Corn & Cranberry Sauce
+4th Grade: Green Beans & Jelly (Plastic)
+🎁 Our Goal: Collect 100 food items per grade level!
+
+🏆 The reward? An EXTRA RECESS! 🎉
+
+Let's come together as a school family to support our community and make a difference this Christmas season. Every donation counts, and we appreciate your generosity!
+
+Thank you for helping us spread a little Christmas cheer! ❤️💚🎄
+
+### 2026-12-01 · Carolyn Lewis Elementary (id 13888272)
+
+Mrs. Bearce's class had a great time performing at their musical, Take a Walk! #WeAreCLE
+
+### 2026-12-01 · Carolyn Lewis Elementary (id 13816490)
+
+Tomorrow is CLE Picture Retake/Make-up Day.
+
+### 2026-12-01 · Conway Public Schools (id 13965162)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-01 · Carolyn Lewis Elementary (id 13888601)
+
+🍬❤️ DECEMBER 2 – CANDY CANE DAY! ❤️🤍
+
+Sweeten up our day with a little Christmas spirit!
+
+Tomorrow, wear RED AND WHITE or your favorite stripes to celebrate Candy Cane Day! 🍭
+
+We can't wait to see everyone looking sweet!
+
+Remember to follow school dress code. ❤️
+
+### 2026-12-02 · Carolyn Lewis Elementary (id 13887297)
+
+Thank you Smith Family Pharmacy for the breakfast you provided to CLE Teachers and Staff! #WeAreCLE
+
+### 2026-12-02 · Carolyn Lewis Elementary (id 13891827)
+
+Ms. Bateman's class enjoyed learning about corn in our garden and having popcorn for a snack. #WeAreCLE
+
+### 2026-12-02 · Carolyn Lewis Elementary (id 13976550)
+
+Today, we celebrate National Special Education Day! 💙 We are so thankful for Mrs. Reed and Ms. Carter and all they do for our CLE students. Thank you for your dedication, patience, compassion, and the difference you make in the lives of our Little Cats each day! We appreciate you both! 🐾💙
+
+#WeAreCLE
+
+### 2026-12-02 · Carolyn Lewis Elementary (id 13888644)
+
+💚🎄 DECEMBER 3 – GRINCH DAY! 🎄💚
+
+We're feeling a little GRINCHY at CLE!
+
+Tomorrow, wear your favorite Grinch shirt, sweatshirt, or festive GREEN accessories!
+
+Let's see all that Grinchy spirit around campus! 💚
+
+Remember to follow school dress code. No props, please!
+
+### 2026-12-03 · Carolyn Lewis Elementary (id 13891887)
+
+📣🦃 A FUN Friday Morning at CLE! 💙🐾
+
+
+Our Little Cats had an extra special welcome at carline! The high school cheerleaders joined us to open doors, share smiles, and spread some school spirit! 📣💙
+
+We even had a surprise visit from the Thanksgiving Turkey! 🦃🍂
+
+A BIG thank you to our high school cheerleaders for helping us kick off the day with lots of smiles and excitement! We love seeing our older students pour into our Little Cats! 💙🐾 #WeAreCLE
+
+### 2026-12-03 · Carolyn Lewis Elementary (id 13812625)
+
+❄️🎄 ONE WEEK AWAY! 🎄❄️
+
+CLE Winter Wonderland is just ONE week away! Join us next Thursday, December 10th, from 5:00–6:30 PM for an evening of holiday magic and fun!
+
+✨ Remember, this year’s event will be a WALK-THROUGH event instead of a drive-through!
+
+We can't wait to celebrate the season with our CLE families! 💙🐾
+
+#WeAreCLE
+
+### 2026-12-03 · Carolyn Lewis Elementary (id 13888673)
+
+🎅💚 DECEMBER 4 – ELF DAY! ❤️🎄
+
+Calling all Santa's little helpers!
+
+Tomorrow is ELF DAY! Dress like one of Santa's little helpers by wearing GREEN, RED, STRIPES, OR YOUR FAVORITE ELF-INSPIRED CLOTHING! 🧝
+
+Let's spread some Christmas magic throughout CLE!
+
+Remember to follow school dress code. No props, please!
+

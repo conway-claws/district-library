@@ -838,3 +838,43 @@ Want to be a Wampus Cat and make a real difference for our students? Apply today
 
 #WeAreWampusCats #TeamConway #ChampionsForKids
 
+### 2026-12-01 · Courtway Middle School (id 13954387)
+
+Congratulations to our October Employee of the Month, Haley McKinley! 🎉💙🐾
+
+As our cafeteria manager, Haley works hard to keep things running smoothly and make sure our students are fed and ready to learn each day! We appreciate all she does to take care of our students and staff and help make Courtway a great place to be!
+
+A special thank you to The Misty Givens Agency for sponsoring our Employee of the Month and helping us celebrate our amazing staff! 💙
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+
+### 2026-12-01 · Conway Public Schools (id 13965168)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Courtway Middle School (id 13974653)
+
+Happy Special Education Day! 💙🐾 We are so lucky to have Ms. Armstrong, Mrs. Gibson, Mrs. Wicker, Ms. Wilcox, Ms. Noel, Ms. Shakeria, Mrs. Crystal, and Ms. Shelton on our Courtway team! These ladies pour their hearts into our students every single day. From the extra encouragement and patience to celebrating even the smallest victories, they make sure our students know they are loved, supported, and capable of great things.
+
+We see how hard you work, and we appreciate you more than you know! We may be a little biased, but we truly believe our team is the BEST! 💙
+#WeAreCourtway #TeamConway #WeAreWampusCats
+
+### 2026-12-02 · Courtway Middle School (id 13977141)
+
+⏰ Deadline Alert!
+
+The Courtway Store closes on Thursday, December 3. Be sure to place your order before the deadline!
+
+✅ All orders will arrive before Christmas break.
+
+Shop now: https://courtwaymerchandiseonlinestore.itemorder.com/shop/home/
+

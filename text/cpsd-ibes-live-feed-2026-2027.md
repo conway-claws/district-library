@@ -1167,3 +1167,44 @@ Want to be a Wampus Cat and make a real difference for our students? Apply today
 
 #WeAreWampusCats #TeamConway #ChampionsForKids
 
+### 2026-11-30 · Caroline Baker (id 13948021)
+
+Peachwave is coming! Peachwave is a frozen yogurt treat stand! They have great options and toppings for all to enjoy.  Click the link to order yours! https://pci.jotform.com/form/263227536783162
+
+### 2026-11-30 · Ida Burns Elementary (id 13949400)
+
+Here is the parent newsletter for the week of 11-30-26
+https://app.smore.com/n/vue7c
+
+### 2026-12-01 · Conway Public Schools (id 13965159)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Ida Burns Elementary (id 13977778)
+
+🎅🏼🎄We have some fun Christmas Dress Up days coming up! We hope you will participate and spread a little Christmas cheer! 🎄🎅🏼
+
+### 2026-12-02 · Ida Burns Elementary (id 13977809)
+
+🍨🍦PeachWave is coming!!! TOMORROW is  the deadline to order!! You must prepay by 9 pm tomorrow! 🍦🍨 Click the link below to order. No cash will be accepted. https://pci.jotform.com/form/263227536783162
+
+### 2026-12-02 · Ida Burns Elementary (id 13977865)
+
+Sorry, parents the deadline to order Peachwave is tomorrow at 9 pm. No cash orders will be accepted. You must prepay by tomorrow at 9.  Follow the link below! 
+https://pci.jotform.com/form/263227536783162
+
+### 2026-12-03 · Ida Burns Elementary (id 13990437)
+
+🍦🍨TONIGHT @ 9:00 pm is the deadline for ordering Peachwave! Follow the link below to order! No cash sales! 🍨🍦
+
+https://pci.jotform.com/form/263227536783162
+

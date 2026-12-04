@@ -2181,3 +2181,153 @@ Want to be a Wampus Cat and make a real difference for our students? Apply today
 
 #WeAreWampusCats #TeamConway #ChampionsForKids
 
+### 2026-11-29 · Audrey Cooper (id 13934448)
+
+🌎✨ Holidays Around the World!  FRIDAY, December 4th, from 5:30-7:00. 🎄🎁
+
+Join us at  Marguerite Vann Elementary for a magical evening exploring holiday traditions from around the world! 🌍❤️
+
+🎨 Explore & Create: Travel around the world through fun, hands-on crafts and activities as we learn how different cultures celebrate the holidays!
+
+☕🍪 Sweet Treats:  End your journey in the cafeteria with delicious hot chocolate and cookies!
+
+🎶 Holiday Music: Enjoy your treats while listening to a special performance by our very own  Vann Voices!
+
+We can't wait to celebrate the season, learn about different traditions, and make wonderful memories with our MVE families! 💙🤍
+
+#WeAreMVE
+
+### 2026-11-29 · Audrey Cooper (id 13936492)
+
+❄️ Holiday Dress-Up Week at Marguerite Vann Elementary! 🎄
+
+Vann families, join us for five festive dress-up days, December 14–18!
+- 🧶 Monday, December 14 — Ugly Sweater Day
+- ⭐ Tuesday, December 15 — Class Theme Dress-Up Day. Your child’s teacher will share the details!
+- ❄️ Wednesday, December 16 — Snow Day
+- 🎅 Thursday, December 17 — Santa or Grinch Day
+- 🚂 Friday, December 18 — Polar Express Pajama Day
+
+Participation is optional. There’s no need to buy anything fancy. If your child wants to join in, wear what you already have!
+
+💙 #WeAreMVE!
+
+### 2026-11-30 · Audrey Cooper (id 13945239)
+
+🎄 December Attendance Challenge 🎄
+
+ Be Here. Be Ready. Be a Winner!
+
+This December, we're celebrating students who show up on time and are ready to learn!
+
+Here's how it works:
+
+- Every morning at 8:00 a.m., we will announce a number.
+- If the student assigned to that number is in your classroom and ready to learn, send them to the office to claim a prize!
+- Each school day brings a new opportunity to win!
+
+Let's encourage our students to show up on time, build positive attendance habits, and finish the semester strong!
+
+🎁 You have to be here to win!
+
+Attendance Matters. Every Student. Every Day.
+
+### 2026-11-30 · Audrey Cooper (id 13949791)
+
+Dear MVES families, 
+
+Today or tomorrow your student(s) will come home with information on our Penguin Patch Holiday Store that will be open December 7-10. You will find a label on the letter showing when your child' class will be shopping. PLEASE take some time to help them fill out a shopping list with a budget, this will help tremendously with our store and the volunteers who will be helping them shop. Also please only send CASH or CHECK (made out to MVES PTO). We will not be taking any other form of payment. If you would like to come when your child is shopping you may do so, but will only be allowed to do so during their assigned time, listed on the letter. We have a variety of items for them to choose from ranging from $0.50-$13.00. Happy Shopping!
+
+If you are interested in volunteering to help at the store please contact Sarah Moore, School Counselor at moores@conwayschools.info.
+
+### 2026-12-01 · Audrey Cooper (id 13957393)
+
+🎄🔔 Jingling All the Way into December at MVE! 🔔🎄
+
+We kicked off our morning with a festive Jingle Bells sing-along and celebrated our first December Attendance Challenge winners! 🎶
+
+These students were in their classrooms and ready to learn at 8:00 a.m., earning them a special prize! 🎉
+
+What a fun way to spread holiday cheer while encouraging great attendance habits. We can't wait to celebrate more winners throughout December!
+
+💙 Every day matters. Every minute counts. Attendance matters!
+
+#WeAreMVE#LevelUp!
+
+### 2026-12-01 · Conway Public Schools (id 13965167)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-01 · Audrey Cooper (id 13965369)
+
+💙 A Special Thank You! 💙
+
+A big thank you to Misty Givens Agency, LLC – Horace Mann Insurance, for treating our staff to a delicious holiday appreciation lunch today! Your kindness and generosity are greatly appreciated.
+
+We are so thankful for community partners who go out of their way to support, encourage, and celebrate our educators. Thank you for making our staff feel extra special today!
+
+#WeAreMVE
+
+### 2026-12-02 · Audrey Cooper (id 13966112)
+
+🎉 Congratulations to Our November Teacher and Staff Member of the Month! 🎉
+
+A special thank you to Misty Givens Agency, LLC – Horace Mann Insurance, for helping us recognize and celebrate our November Teacher of the Month!
+
+🌟 Teacher of the Month: Mrs. Audrey Cooper, Instructional Coach
+
+🌟 Staff Member of the Month:  Ms. Racquel Johnson, Building Substitute
+
+Thank you, ladies, for your hard work, dedication, and commitment to Marguerite Vann Elementary. We appreciate all that you do each day to support our students and staff. Your contributions make a difference in our school community, and we are grateful to have you both on our team!
+
+Join us in celebrating these two deserving ladies! 💙🤍
+
+#WeAreMVE
+
+### 2026-12-02 · Audrey Cooper (id 13977922)
+
+🎄 Guess Our Holiday Dress-Up Theme!🎄
+
+Our MVE staff are spreading a little extra holiday cheer throughout the month of December! Each day, our staff will dress up according to a different holiday theme, and we're challenging our students to figure out what it is!
+
+We love bringing a little extra fun, laughter, and Christmas spirit to our school days! ❤️💚
+
+👀 Take a look at today's pictures. Can you guess our dress-up theme?
+
+Drop your guesses in the comments below! ⬇️
+
+#MVEHolidayFun #WeAreMVE
+
+### 2026-12-03 · Audrey Cooper (id 13990794)
+
+🎄 Another Day of Holiday Dress-Up Fun!🎄
+
+Our staff are having so much fun spreading holiday cheer and bringing a little extra joy to our students each day! We love making this season merry, bright, and memorable at Marguerite Vann!
+
+🔍 Take a close look at today's outfits. Can you guess what our dress-up theme was?
+
+Drop your guesses in the comments below! ✨
+
+#HolidayCheer #MakingMemories #VannPride
+
+### 2026-12-03 · Audrey Cooper (id 13991478)
+
+🌎🎄 REMINDER: Holiday Family Night is TOMORROW!
+
+📅 Friday, December 4
+⏰ 5:30–7:00 p.m.
+📍 Marguerite Vann Elementary
+
+Join us for a fun-filled evening as we explore holiday traditions from around the world! Enjoy hands-on crafts and activities with your family, then wrap up the evening in the cafeteria with hot chocolate, cookies, and a special performance by our very own Vann Voices! ☕🍪🎶
+
+We can't wait to celebrate the holiday season and make special memories with our MVE families. We hope to see you there!
+

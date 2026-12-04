@@ -1619,3 +1619,75 @@ Ruth Doyle Girls Basketball  hustlers of the week are  Aven Reibe,  Amelie Albor
 
 Ruth Doyle Girls Basketball  hustlers of the week are  Aven Reibe,  Amelie Albores, Harlee Fournier (not pictured), and Ellison Charton.
 
+### 2026-11-30 · Conway Public Schools Athletics (id 13944337)
+
+RDMS Basketball Players of the Week 
+
+William Mitchell 
+Mason Davis
+Luke Brown 
+Luke Whitehead
+
+### 2026-11-30 · Rachel Fowler (id 13945580)
+
+📘 Tomorrow (December 1) is the last day to order your 2027 RDMS yearbook for just $30! Capture the memories and moments of the year—and save before the price goes up after December 1.
+
+Get yours today! 🌟
+
+https://yearbookforever.com/school-store/GCM7qAsvFG23IHjwA51GHptD
+
+### 2026-12-01 · Conway Public Schools Athletics (id 13947640)
+
+🏀 GAMEDAY ALERT! 🏀
+
+RDMS Basketball is back in action this week! 
+
+They will travel to Benton to take on Mt. View Middle
+
+📅 Date: Tuesday, Dec 1. 
+📍 Location: @  Mountain View Middle School (Benton)
+⏰ First Tip-off: 4:00 PM (CST)
+
+### 2026-12-01 · Conway Public Schools (id 13965169)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Conway Public Schools Athletics (id 13972020)
+
+RDMS Basketball traveled to Benton and came home with a couple of wins 
+
+Great job teams! 
+
+It's a great day to be a Wampus Cat!🚾
+
+### 2026-12-03 · Conway Public Schools Athletics (id 13979944)
+
+🏀 RDMS BASKETBALL GAME DAY ALERT!🏀
+
+After 3 straight road games, it's time for RDMS to defend home court! 
+
+RDMS will be taking on Bethel Middle. 
+
+📅 Date: Thursday, Dec. 3
+📍 Location: Carl Stuart Gym
+⏰ First Tip-off: 4:30 PM
+
+### 2026-12-03 · Rachel Fowler (id 13988759)
+
+🦌🍪 Reindeer Cookies & Christmas Cheer! 🎄❤️
+
+WIN time got a little sweeter as Mrs. Daniel, Mrs. Willcutt, and our Caring Cats made reindeer cookies! We followed a visual recipe, practiced following step-by-step directions, and got creative as we turned simple cookies into adorable reindeer.
+
+The best part? Getting to enjoy our hard work with a sweet little treat at the end! 😋
+
+A little learning, a little creativity, and a whole lot of Christmas fun with our Caring Cats! ❤️🎅
+

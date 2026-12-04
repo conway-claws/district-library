@@ -1211,3 +1211,86 @@ Congratulations to our November 6th Grade Students of the Month at Simon Middle 
 
 Congratulations to our November 7th Grade Students of the Month at Simon Middle School! 🎉👏Joy has been an incredible asset to our school district as we launch our new Unified Bowling Team! She willingly steps up wherever she is needed—whether taking pictures, assisting classmates, or showcasing her own bowling skills. Beyond her commitment to helping make this new program a success, Joy’s compassion, friendship, and willingness to support peers with everyday skills show what it truly means to be a great teammate and an even better person. Thank you for everything you bring to our school community, Joy! 🎳Ameer brings a positive attitude that sets the tone for the entire classroom! He gives thoughtful answers and isn't afraid to ask questions when he wants a clearer explanation—often helping the whole class deepen their understanding in the process. On top of his curiosity, Ameer is always kind to his classmates and quick to share supplies or information without even being asked!Way to go, Joy and Ameer! We are so proud of you both! 🌟📚#WeAreSimon #SimonStrong #RaisingTheStandard
 
+### 2026-11-27 · Angel Moix (id 13892775)
+
+October was Down Syndrome Awareness Month.  
+
+We rocked our craziest socks to celebrate our amazing classmates!  🧦✨
+
+### 2026-11-30 · Angel Moix (id 13940379)
+
+Important reminder!
+
+Nutcracker permission slips due Thursday, December 3rd!
+
+### 2026-11-30 · Angel Moix (id 13943418)
+
+Update on Nutcracker field trip!
+
+If your child didn't bring home their permission slip before Thanksgiving, they should bring it home today.  
+
+You can also find the document in PDF form here. https://aptg.co/v197hM 
+
+The theater is needing a total head count from us by the end of the day on December 3rd. If you need to return the form but pay next week, please note it on your student's permission slip.
+
+We are excited for this experience with the students!
+
+### 2026-11-30 · Angel Moix (id 13941370)
+
+📚 The Scholastic Book Fair is coming to Simon Middle School! 🎉
+
+Mark your calendars for December 3–14! Get ready to browse the newest releases, bestselling series, and must-have titles—all while helping raise funds directly for our school.
+
+Here’s how to get ready before the doors open:
+
+Set up an eWallet: Let your student shop cash-free! Funds now roll over from year to year and can even be shared with family or transferred between siblings. Cash and cards also accepted!
+
+Share the Fair: Help ensure no student leaves empty-handed by contributing to our school's giving program.
+
+Preview & Shop Online: Take a 360° virtual tour of the fair now, or shop an expanded selection online from December 3–16 (25% of every online purchase benefits our school, with free shipping on book-only orders over $35!).
+
+Get started, set up your eWallet, and preview the books here:
+👉 https://bookfairs.scholastic.com/bf/simonmiddleschool1
+
+### 2026-11-30 · Angel Moix (id 13824315)
+
+We are excited to invite our Simon Middle School families to join us for Reading Around the World: Family Literacy Night! This will be a fun evening of exploring different countries, celebrating cultures, and encouraging a love of reading!
+
+🌎 Event Details
+Date: Tuesday, December 8, 2026
+Time: 5:30–7:00 PM
+Location: Simon Middle School Cafeteria
+
+A few exciting things to look forward to:
+📚 Book Fair on Campus! Families will have the opportunity to shop our school book fair during the event.
+🌍 Reading Around the World! Students will use their reading passports as they travel from country to country, completing activities along the way.
+🎁 Door Prizes! Families will have opportunities to win door prizes at the end of the evening.
+🏆 Grade-Level Attendance Challenge! The grade level with the highest attendance at Family Literacy Night will earn an EXTRA RECESS! Let's see which grade can bring the most families!
+
+### 2026-12-01 · Angel Moix (id 13962167)
+
+Hello Families,We are excited to share an upcoming opportunity from the Arkansas Department of Education! John Kaminar, Public Information Coordinator, is hosting four short online information sessions this December to highlight the many resources available to support our service members, veterans, and military families.If you would like to learn more about these programs and support services, please join any of the following sessions:Schedule:- December 8 at 1:00 PM- December 10 at 11:00 AM- December 14 at 12:00 PM (Noon)- December 17 at 2:00 PMZoom Login Information (same for all four sessions):Join Zoom Meeting: https://us06web.zoom.us/j/82658879558Meeting ID: 826 5887 9558For additional questions, you can reach out directly to John Kaminar at John.Kaminar@ade.arkansas.gov or 501-683-5188.
+
+### 2026-12-01 · Conway Public Schools (id 13965170)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Angel Moix (id 13960364)
+
+🎳 STATE BOUND! 🏆
+
+Huge congratulations to our Simon Middle School Unified Bowling team! Their hard work, teamwork, and incredible sportsmanship have officially punched their ticket to State.
+
+They hit the lanes to compete next week—drop a 🎉 or 🎳 in the comments to wish them luck!
+
+#WeAreSimon #SimonStrong #RaisingTheStandard
+

@@ -1045,3 +1045,53 @@ I just want to say happy Thanksgiving to my extended family. I'm thankful to be 
 
 TMac
 
+### 2026-12-01 · Conway Public Schools (id 13959148)
+
+The Conway Public Schools Board of Education will hold a Special Board Meeting today, December 1, at 5:00 p.m. in the District Administration Building Board Room. CPSD Board of Education Special Meeting: Tuesday, December 1, 2026 at 5:00 PM.Livestream: Access the broadcast on the CPSD YouTube ChannelIn Person: Central Administration Building - Overflow at CHS lecture HallAgenda: CPSD School Board Information
+
+### 2026-12-01 · Conway Public Schools (id 13965157)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Conway Public Schools (id 13943059)
+
+Happy Special Education Day! 💙✨ Today, we are celebrating the incredible heart, dedication, and expertise of our Special Services team across Conway Public Schools.
+
+Supporting every student takes a village, and we are so grateful for every single person who makes that happen: from our K–12 Teachers, Homebound Teachers, JDC Teacher, and Paraprofessionals in the classroom, to our Speech, Occupational, and Physical Therapists helping students thrive every day.
+
+A huge thank you as well to our School Psychologists, Special Education support team, and the Special Education leadership team for advocating, guiding, and leading behind the scenes.
+
+Thank you for championing our students and making sure every Wampus Cat has what they need to succeed! 🐾💙
+
+#SpecialEducationDay #TeamConway #WeAreWampusCats #EveryStudentEveryDay
+
+### 2026-12-03 · Conway Public Schools (id 13377919)
+
+🌟 INSIDE THE PLAYBOOK: Did You Know? 📋
+Did you know that our 2026 Division of Elementary and Secondary Education (DESE) monitoring for Special Education resulted in ZERO findings?
+
+This means our district demonstrated full compliance with all state and federal special education requirements! This milestone reflects the incredible dedication of our teachers, service providers, paras, and administrators who do what is best for students every single day. Way to lead by example, Team Conway! 💙🐾
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-03 · Conway Public Schools (id 13986061)
+
+The Conway Public Schools Board of Education will hold a Special Board Meeting today, December 3, at 5:00 p.m. in the District Administration Building Board Room. 
+
+CPSD Board of Education Special Meeting: Tuesday, December 3, 2026 at 5:00 PM.
+
+Livestream: Access the broadcast on the CPSD YouTube Channel - https://www.youtube.com/channel/UCZhJym4G3x-JcQMQsGrjgBQ
+
+In Person: Central Administration Building - Overflow at CHS lecture Hall
+
+Agenda: CPSD School Board Information - https://www.conwayschools.org/page/schoolboard
+

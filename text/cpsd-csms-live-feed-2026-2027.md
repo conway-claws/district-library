@@ -1631,3 +1631,97 @@ The most popular recipe created was the Orange Dreamsicle- made up of Fanta, hal
 
 #WeAreCarlStuart #WeAreConway #ChampionsforKids
 
+### 2026-11-29 · Carl Stuart Middle School (id 13936712)
+
+CSMS Newsletter November 30-December 4: https://conwaypublicschools.edurooms.com/newsletters/carl-stuart-middle-school/newsletters/2026-2027-newsletter-november-30-december-4
+
+### 2026-11-30 · Carl Stuart Middle School (id 13891455)
+
+❄️ It's almost time to dance the night away! Our 6th and 7th graders have a fun night coming up! Be sure to check your email for all the details about our upcoming Winter Dance! 💙🎶 
+
+#WeAreCarlStuart
+
+### 2026-11-30 · Carl Stuart Middle School (id 13891440)
+
+Dear Carl Stuart Families,
+
+Get ready to dance the night away! Our Carl Stuart Winter Dance is coming up, and we can't wait for our 6th and 7th graders to join us for a fun evening with friends!
+
+❄️ Winter Dance Details
+
+Date: Friday, December 11
+
+Time: 5:30–7:30 PM
+
+Location: Carl Stuart Cafeteria
+
+Who: 6th and 7th grade students only
+
+🎟️ Ticket Information
+Students can purchase presale tickets for just $3 from December 2–8. Tickets will also be available at the door for $5.
+
+Concessions will be available for purchase throughout the evening, so be sure to bring a little extra spending money!
+
+### 2026-11-30 · Carl Stuart Middle School (id 13857302)
+
+🎨✨ CSMS FBLA is spreading some holiday cheer! We’re packing craft kits for Arkansas Children’s Hospital and need YOUR help. Consider donating: word search books, friendship bracelet thread, colored beads, Q-tips, 4-pack crayons, or mini tempera paints. Drop off your donations at the front office by December 14! Let’s get creative and make a difference together! 💛🖌️
+
+#WeAreCarlStuart #WeAreConway #ChampionsforKids
+
+### 2026-12-01 · Conway Public Schools (id 13965171)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Carl Stuart Middle School (id 13969217)
+
+Today is Special Education Day! 💙
+
+We are so thankful for the incredible team who shows up for our students every single day! From the countless hours of paperwork and planning to the late nights spent making sure every student has what they need to succeed, this team puts so much heart into their work. Their dedication makes a difference in ways big and small, and we are so grateful for everything they do! Thank you for all the ways you support, encourage, and champion our students! 💙🐾
+
+#WeAreCarlStuart #ChampionsforKids
+
+### 2026-12-02 · Carl Stuart Middle School (id 13976884)
+
+Hello, Carl Stuart Families!Did you know Schoology has a feature that makes it easy to stay up to date on your child's grades and assignments?The Parent Email Digest allows you to receive a daily or weekly email summary with important information about your child's progress in Schoology. This is a great way to stay informed without having to log in and check frequently!What Does the Email Include?The Parent Email Digest can include:Current grades for each courseOverdue or missing assignmentsTitles of overdue assignments, tests, and discussionsRecent student activityHow to Set Up Your Weekly Email SummaryLog in to Schoology using your parent/guardian account. If you do not have an account, check out this page for instructions. Schoology App Parent Registration, Navigation, and Checking Grades. (A parent code is required.)Click the menu bar at the top of the screen.Select your child's name from the list. You may need to select My Children first.Click the More button near the top and select your child's name.Select Settings, then click the Notifications tab.Find Parent Email Digest.Under Email Summary, toggle the setting to On.Select Weekly.Choose the day and time you would like to receive your email.Click Save Changes.Want Even More Updates?Schoology also offers an Overdue Submissions Email setting. When turned on, you will receive an email each time your child misses an assignment due date rather than waiting for the weekly summary.Our Recommendation:Weekly Parent Email Digest → ONOverdue Submissions Email → ONThese two settings are a great way to stay informed about your child's academic progress and help them stay on track!Thank you for your continued support!Carl Stuart Middle School
+
+### 2026-12-02 · Carl Stuart Middle School (id 13976994)
+
+📸 7th Grade Families! Don't forget to purchase a Yearbook Memory Page to celebrate your student's time at Carl Stuart!Memory pages are a great way to recognize your student with a special photo and message in this year's yearbook. Available Sizes & Pricing:
+• Quarter Page (4.25” x 5.5”) – $15
+• ⅙ Page (4.25” x 3.5”) – $10Two Ways to Submit:1️⃣ Let Us Design It! Send a photo and brief message to Mrs. Hunter, and we will create a proof for your approval.
+📅 Deadline: Friday, December 18, 20262️⃣ Design Your Own! Create your own memory page and submit it to Mrs. Hunter. Canva works best!
+📅 Deadline: Friday, January 8, 2027Cash or checks made payable to CSMS are accepted.Please contact Mrs. Starla Hunter with questions or submissions at hunters@conwayschools.info.Don't miss this opportunity to give your 7th grader a special yearbook memory! 🐾💙#WeAreCarlStuart #WeAreConway
+
+### 2026-12-03 · Carl Stuart Middle School (id 13978573)
+
+🍕 Help us show our teachers some love!
+
+Carl Stuart Middle School is selling Domino’s Slice the Price cards to help fund teacher appreciation!
+
+For just $20, you’ll receive buy-one-get-one-FREE large pizzas at Domino’s through June 30, 2027. Every card sold helps us reach our goal, and students can earn prizes for every card they sell!
+
+📬 Students will bring home order forms on Thursday, December 3. There are two ways to purchase:
+• Online using the link below
+• By completing the paper order form
+
+📅 All paper order forms and money are due back to students’ 3rd period (homeroom) teacher by Thursday, December 17.
+
+Share the link with friends and family, grab a card, and help us make teacher appreciation extra special!
+
+🍕 Order online: https://dominos.cards/59281?src=social_share
+
+Thank you for supporting Carl Stuart Middle School! 💙
+
+### 2026-12-03 · Carl Stuart Middle School (id 13975352)
+
+Reminder: Pajama Day is on Friday, December 4. Students can bring $1 to participate.
+

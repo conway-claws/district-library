@@ -4191,3 +4191,256 @@ Your Wampus Cats pull out another tight one! Big nights from seniors KJ Johnson 
 
 #cultureiseverything
 
+### 2026-11-30 · Conway Athletics (id 13944096)
+
+We are back from Thanksgiving break and have a full week of events!
+
+### 2026-11-30 · Trenton Ellis-Brewer (id 13949865)
+
+CONWAY HIGH SCHOOL FOOTBALL | NATIONAL SIGNING DAY 🖊️🏈 Come out and support these two outstanding young men as they officially sign to continue their academic and athletic careers at the next level! ⭐ WR Kambrien Blackmon – Missouri State University ⭐ TE Elijah Collum – Louisiana Tech University We are extremely proud of their hard work, dedication, and commitment to excellence both on and off the field. Join us as we celebrate this incredible milestone and the beginning of their next chapter! Once a Wampus Cat, Always a Wampus Cat! 💙 #BeTheBest #NSD #RecruitTheCats #WampusCatFootball
+
+### 2026-11-30 · Conway High School (id 13796949)
+
+Step into the magic of the holiday season as CHS Choir presents their 2nd annual Home for the Holidays, an enchanting evening filled with nostalgic charm, timeless music, and festive cheer. The concert space will be transformed into a cozy holiday setting, adorned with twinkling lights, evergreen garlands, classic Christmas ornaments, and warm, inviting touches reminiscent of holidays gone by. Think vintage Christmas charm, the glow of candlelight, and the comforting beauty of traditional holiday décor that brings back memories of cherished family gatherings and Christmases past.
+
+Enjoy the beautiful voices of our talented high school singers as they perform a heartwarming blend of beloved traditional holiday carols and fresh, contemporary seasonal favorites. As the music fills the room, guests will savor a delicious selection of dessert hors d’oeuvres while soaking in the sights, sounds, and spirit of the season.
+
+Whether it’s the familiar melodies that take you back to childhood, the nostalgic decorations that stir treasured memories, or the joy of gathering together during this special time of year, this evening promises to capture the timeless magic of the holidays.
+
+Join us for a memorable celebration of music, tradition, and the simple joys of the season—an evening that reminds us there truly is no place like Home for the Holidays!
+
+📅 December 4–5, 2026 | 7:00 p.m.
+📍 Conway High School Cafeteria
+
+🎟️ Purchase your tickets for this memorable event NOW at https://gofan.co/app/school/AR4663_4
+
+Tickets are available online only through GoFan. All attendees must have a ticket purchased through GoFan.
+
+### 2026-12-01 · Joseph Moon (id 13953171)
+
+After a few weeks away, the Cats are back at Buzz Bolding tonight!
+
+### 2026-12-01 · Conway Athletics (id 13955925)
+
+GAME DAY 🚾 🏀
+
+📍 BUZZ BOLDING ARENA 
+
+⏰  JV @ 4:45 PM 👉🏾 VARSITY @6:00PM
+
+🆚 Marion High School
+
+### 2026-12-01 · Conway Public Schools (id 13965173)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-01 · Conway Athletics (id 13966098)
+
+A clean sweep for the Lady Cats! 🧹
+Three games. Three wins. 🚾🏀
+
+### 2026-12-01 · Joseph Moon (id 13966405)
+
+Defense got it done and the Cats start the week with a win!
+
+### 2026-12-02 · Conway High School (id 13972324)
+
+🏆 A HUGE CONGRATULATIONS TO OUR MODEL UN TEAM! 🏆
+
+The Conway High School Model UN team competed in the 61st Arkansas Model United Nations Conference, held on the campus of the University of Central Arkansas on Friday, November 20, and Saturday, November 21.
+
+With over 600 students participating and 135 delegations representing Arkansas, Missouri, and Louisiana, our students had an outstanding showing!
+
+The Conway High School delegation representing the Republic of Korea earned the OVERALL MOST OUTSTANDING DELEGATION AWARD at the Arkansas Model UN Conference! 🎉
+
+Additionally, the delegations of Chile and Iraq placed among the top 15 delegations, earning Honorable Mention Outstanding Delegation awards.
+
+Outstanding Position Paper Awards
+
+Korea and Chile – Outstanding Position Paper
+
+Thailand – Honorable Mention Outstanding Position Paper
+
+Most Outstanding Delegate Awards
+
+Congratulations to the following students who earned the top delegate award in their committees:
+
+Landon Wharton – Disarmament and Security Committee
+
+Milina Michel – Human Rights Council
+
+Zenna Dean – Executive Board of the World Health Organization
+
+Most Outstanding Delegate Runner-Up Awards
+
+Hugh Lamey – Economic and Financial Committee
+
+Emmanuel Godinez – Human Rights Council
+
+Outstanding Delegate Honorable Mention Awards
+
+Jeffrey Tan – Economic and Financial Committee
+
+Brooke Simpson – Economic and Financial Committee
+
+Additional Conference Honors
+
+Two Conway students were elected as Rapporteurs (committee reporters at the awards assembly):
+
+Milina Michel – Human Rights Council
+
+Jeffrey Tan – Economic and Financial Committee
+
+Jeffrey also earned a certificate and gavel for serving as an opening session speaker!
+
+General Assembly Accomplishment
+
+In the General Assembly, the delegations of Korea and Chile sponsored a draft resolution that successfully passed.
+
+Congratulations to all of our students for their hard work, preparation, and outstanding representation of Conway High School! What a fantastic showing!
+
+#WampusCats #ConwaySchools #ModelUN
+
+### 2026-12-02 · Conway High School (id 13974648)
+
+🩺 Healthcare Career Fair! 🩺
+
+A huge THANK YOU to all of the healthcare professionals who took time out of their busy schedules to participate in our Healthcare Career Fair!
+
+Our students had the opportunity to explore a variety of healthcare careers, ask questions, learn about educational pathways, and gain valuable insight from professionals working in the field.
+
+We would like to extend a special thank you to the following individuals for sharing their time, knowledge, and experiences with our students:
+
+Brooke Halter, Angela Bishop, Ellen Dittrich, Alicia Elkins, Randal Green, Rick Stapleton, Rachel Pace, Lauren Rogers, Jennifer Simpson, Candice Robinson, Nicolas Alexis, Derrick White
+
+We would also like to recognize and thank the following organizations for supporting our students and sending representatives to participate:
+
+·       UCA Department of Communication Sciences and Disorders
+
+·       Conway Regional Health System
+
+·       Conway Fire Department
+
+·       FYZICAL Therapy & Balance Centers
+
+·       Arkansas Children's Hospital
+
+·       Champion Chiropractic
+
+·       Conway Counseling and Wellness Center
+
+·       Central Arkansas Veterans Healthcare System
+
+·       Texas Health - Fort Worth
+
+We are incredibly grateful for our community partners and their willingness to invest in the education of our students. Opportunities like these help bring classroom learning to life and inspire the next generation of healthcare professionals!
+
+Thank you for helping make this event a success! 💙
+
+#HealthcareCareers #CommunityPartners #WampusCatPride
+
+### 2026-12-02 · Conway High School (id 13973642)
+
+November Spanish Club Meeting!
+
+Our November Spanish Club meeting was full of learning, laughter, and a little Thanksgiving fun!
+
+Students explored Thanksgiving-related vocabulary in Spanish and put their knowledge into practice with fun activities. They tested their vocabulary skills in a guessing game similar to charades, describing words in Spanish without saying them while teammates tried to guess the correct answer. Students also wrote heartfelt thank-you notes to their favorite teachers, showing appreciation for those who make a difference in their lives. ❤️
+
+We added a little friendly competition with our Guess How Many Candy Corns Are in the Jar? contest! 🍬 Congratulations to Tamaris Johnson, our contest winner!
+
+And, of course, no Spanish Club meeting would be complete without our usual coffee, cookies, and great company! ☕🍪
+
+We're thankful for our wonderful students and the opportunity to learn, connect, and celebrate together!
+
+#CHSSpanishClub #SpanishClub #ThanksgivingFun #LearningSpanish #Gratitude #ConwayWampusCats
+
+### 2026-12-03 · Canaan Groesbeck (id 13955994)
+
+Wampus Cat Swim is back! They are heading to Bixby, Oklahoma for their meet today. 
+Let's go Cats!!
+
+### 2026-12-03 · Trenton Ellis-Brewer (id 13981182)
+
+Congratulations to these two outstanding young men on officially signing to continue their academic and athletic careers at the collegiate level!
+
+⭐ WR Kambrien Blackmon – Missouri State University
+
+⭐ TE Elijah Collum – Louisiana Tech University
+
+Your hard work, dedication, and commitment to excellence have paid off. We are extremely proud of you both and excited to see what the future holds!
+
+Once a Wampus Cat, Always a Wampus Cat! 💙
+
+#BeTheBest #NSD #RecruitTheCats
+
+### 2026-12-03 · Conway High School (id 13974550)
+
+Spanish III: Learning Spanish One Recipe at a Time! 🍽️
+
+The week before Thanksgiving break, Sra Tedford's Spanish III students took their learning from the classroom to the kitchen with a fun and delicious cooking project!
+
+Students began by learning vocabulary related to cooking and reviewing the grammar rules for using formal commands (mandatos formales). They then researched an authentic recipe from a Spanish-speaking country, translated it into Spanish, and rewrote the cooking instructions using formal commands.
+
+But the learning didn't stop there! Students prepared their dishes at home, took pictures of the cooking process, and created presentations to share their experiences with the class. During their presentations, they practiced using the past tense to describe what they did, the steps they followed, and how their dishes turned out.
+
+The best part? Students brought samples of their delicious creations to share with their classmates! 😋
+
+It was a wonderful opportunity to connect language learning with culture, food, creativity, and real-life communication.
+
+¡Aprendimos, cocinamos, compartimos y, por supuesto, disfrutamos de una deliciosa experiencia!
+
+A special thank-you to our students and families for making this project such a success! ❤️
+
+#SpanishIII #LearningSpanish #AuthenticRecipes #HispanicCulture #HandsOnLearning #ConwayWampusCats #AprendiendoEspañol
+
+### 2026-12-03 · Joseph Moon (id 13982102)
+
+Make the short drive to the V-Town Showdown to watch the Cats take on the Bears!
+
+### 2026-12-03 · Marcelle Goins (id 13986182)
+
+Today's 9th Grade girls and boys basketball games vs. LR Central has been canceled. The 8th Grade girls and boys basketball teams will face Pinnacle View Middle School staring at 5:00 at Conway High School Old Gym.
+
+### 2026-12-03 · Conway High School (id 13988547)
+
+💈✂️ IT'S BACK! Our 2nd Annual Free Haircut & Hair Event! ✂️💇🏽‍♀️
+
+We're excited to bring back an opportunity to give our High School Wampus Cats a fresh look and a fresh start before we start Christmas break.! 
+
+Once again, barbers from Picture Perfect are partnering with us to give back to our students by providing FREE haircuts during this special morning event!
+
+And ladies, we haven't forgotten about you!  We will also have a stylist on-site to provide edge touch-ups and hair trims.
+
+Parents, here's how to get your student involved:
+
+Sign your student up using the link below!
+
+https://docs.google.com/forms/d/e/1FAIpQLSc2Xk6eYYMzbua5G-TZ539e2gkd7jaq7lv1sjVCi69MhbZg0Q/viewform?usp=dialog
+
+Spots are LIMITED, so be sure to register as soon as possible.
+
+This is a morning event, and registration is available on a first-come, first-served basis.
+
+We are grateful to our amazing community partners at Picture Perfect and our stylist for continuing to pour into our students. It's about more than a haircut—it's about confidence, community, and making sure our students feel their best! 🐾
+
+Let's get our Wampus Cats looking fresh!
+
+### 2026-12-03 · William Frazier (id 13989017)
+
+There will be a Sr Girls track meeting on  Tuesday 12-8 In Coach Frazier's classroom
+Room 363. You Must attend. If you need a WIN Pass come by Coach Frazier's room before hand
+
+### 2026-12-03 · Joseph Moon (id 13991862)
+
+The Cats battle back from down 10 in the 3rd to defeat Sylvan Hills 66-60!
+

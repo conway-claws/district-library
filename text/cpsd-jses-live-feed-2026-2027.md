@@ -1306,3 +1306,61 @@ Want to be a Wampus Cat and make a real difference for our students? Apply today
 
 #WeAreWampusCats #TeamConway #ChampionsForKids
 
+### 2026-11-29 · Barbara Clardy (id 13935195)
+
+MESSAGE FROM JSE PTO:
+
+🚂 ONE WEEK UNTIL WINTERFEST! 🎄
+
+All aboard the Polar Express! Join Jim Stone Elementary PTO for the 4th Annual Winterfest on Sunday, December 6, from 2:00–4:00 p.m. Admission is FREE, and the whole community is invited!
+
+Enjoy bounce houses, live animals and a petting zoo, 30+ carnival games, food, Santa and photo opportunities, and holiday decorations. Tickets and wristbands are available for activities.
+
+📣 Business sponsorships are due by end of day Monday, November 30, for inclusion on sponsorship posters. Ticket preorders are due by end of day Wednesday, December 2. Tickets will be distributed Thursday, December 3.
+
+Every ticket, sponsorship, and donation supports Jim Stone Elementary students and school. We can’t wait to see you there! ❤️
+
+JSE PTO
+
+Ticket and sponsorship order form:  https://drive.google.com/file/d/16yyoKPNvhcn9-loPXSrqHpsAqJjXAnMf/view?usp=sharing
+
+#WeAreJSE
+
+### 2026-12-01 · Barbara Clardy (id 13964964)
+
+🎄 TONIGHT is the night! Join us for Jim Stone Elementary’s holiday musicals! 🎶
+
+🦌 1st & 2nd Grade:  THE LITTLEST REINDEER @  5:30 p.m.
+🎵 3rd & 4th Grade:  JINGLE BELL JUKE BOX @  6:15 p.m.
+
+Performers, please arrive 15 minutes prior to start time.
+
+📍 James H. Clark Auditorium, 2500 Prince St., Conway, AR
+
+#WeAreJSE
+
+### 2026-12-01 · Conway Public Schools (id 13965166)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Barbara Clardy (id 13950183)
+
+MESSAGE FROM PTO:
+
+This Friday, December 4th is the next PTO Winterfest Incentive...PAJAMA DAY! Students are invited to wear pajamas, fuzzy socks, and winter gear.  (District dress code still applies.)
+
+#WeAreJSE
+
+### 2026-12-03 · Barbara Clardy (id 13989384)
+
+MESSAGE FROM JSE PTO: Please make sure to check your student's school folder today for your PTO Winterfest Tickets! This event will be held on Sunday, December 6 from 2:00-4:00 at Jim Stone! We are excited to see you there!  -JSE PTO
+

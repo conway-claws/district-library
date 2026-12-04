@@ -1430,3 +1430,60 @@ Operation: Save the Turkeys is officially underway! 🕵️‍♂️🎨 Our stu
 
 #JuliaLeeMoore #WeAreJLM #DisguiseATurkey
 
+### 2026-11-30 · Julia Lee Moore Elementary (id 13849247)
+
+Look who stepped into the guest reader chair! 📚❤️ We loved having this sweet big sister read to her sibling's class!
+
+#JuliaLeeMoore #WeAreJLM #SchoolFamily
+
+### 2026-12-01 · Julia Lee Moore Elementary (id 13861504)
+
+Soaking up every bit of playground fun and making the sweetest memories together. 💛🌟
+
+#JuliaLeeMoore #WeAreJLM #RecessTime
+
+### 2026-12-01 · Conway Public Schools (id 13965164)
+
+CPSD family! Our CATS in Community Food Drive is for our school families who are in need of food and resources over the December Holiday break. Come see us this Friday, December 18, for our food distribution from 10 a.m. to noon at the Conway High School Roundabout.If you are interested in donating, please see the information below!📅 Collection Dates: Today through December 16 to donate for this food drive.📍 Drop-Off Locations:
+• Conway High School
+• Kroger – Prince Street
+• Walmart – Highway 65
+• United Way – 1107 Main Street, Conway
+• Conway Junior High School
+• All Conway middle schools🥫 ITEMS WE’RE COLLECTING:
+🥜 Proteins & Soups: Peanut butter, canned tuna, soups
+🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
+🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
+
+### 2026-12-02 · Julia Lee Moore Elementary (id 13953840)
+
+Beautiful weather, a peaceful spot, & the perfect book. What more can you ask for? 3rd graders bringing their love of reading to recess! ✨📚
+
+#JuliaLeeMoore #WeAreJLM #ThirdGrade
+
+### 2026-12-02 · Jalon Hughes (id 13976069)
+
+Dear Parent/Guardian,
+
+If you are receiving this message, our records indicate that your student has accumulated 5 or more unexcused absences this school year.
+
+This is a friendly reminder to submit any documentation regarding these absences to the school office as soon as possible.
+
+We encourage families to monitor attendance closely to prevent additional unexcused absences. Students who reach 8 unexcused absences may require an in-person parent meeting to discuss attendance concerns and develop a plan to prevent reaching 10 unexcused absences.
+
+If you have already submitted documentation or have questions regarding your student's attendance, please contact our front office.
+
+Thank you for your attention to this matter and your partnership in supporting regular school attendance.
+
+Julia Lee Moore Elementary Administration
+
+### 2026-12-02 · Julia Lee Moore Elementary (id 13975239)
+
+JLM Choir practice is canceled for tomorrow, December 3rd. Please make arrangements for regular student dismissal. Thank you!
+
+### 2026-12-03 · Julia Lee Moore Elementary (id 13954172)
+
+New words, new worlds! 📖💛 Thank you to the Conway Morning Rotary Club for visiting our third graders and giving each student a dictionary of their own.
+
+#JuliaLeeMoore #WeAreJLM #ConwayMorningRotaryClub
+
