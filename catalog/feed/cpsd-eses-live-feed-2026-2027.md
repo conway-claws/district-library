@@ -11,10 +11,10 @@ drive_kind:
 rights: public-web
 text: text/cpsd-eses-live-feed-2026-2027.md
 retrieved: 2026-12-04
-verified: 2026-12-01
+verified: 2026-12-08
 status: current
 tags: [live-feed, 2026-2027]
-last_check: 2026-12-01
+last_check: 2026-12-08
 fail_since:
 fail_reason:
 ---
