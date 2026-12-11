@@ -878,3 +878,11 @@ The Courtway Store closes on Thursday, December 3. Be sure to place your order b
 
 Shop now: https://courtwaymerchandiseonlinestore.itemorder.com/shop/home/
 
+### 2026-12-08 · Courtway Middle School (id 14033186)
+
+Congratulations to our 7th grade band members Braylon W., Bella J., Jayson N., and Milan P. for earning a seat in the ASBOA Region IX Junior High All-Region Band! 🎶👏
+
+These students will participate in an All-Region clinic and perform in a concert in January. We are so proud of them and all the hard work that went into earning this honor!
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+

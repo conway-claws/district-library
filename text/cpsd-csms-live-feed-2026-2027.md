@@ -1725,3 +1725,27 @@ Thank you for supporting Carl Stuart Middle School! 💙
 
 Reminder: Pajama Day is on Friday, December 4. Students can bring $1 to participate.
 
+### 2026-12-08 · Carl Stuart Middle School (id 14028864)
+
+❄️ Spreading a little WinterFest magic! 🎄
+
+On Sunday, December 6, our Carl Stuart D3 and G3 students joined Mr. Hogan, Mrs. Franklin, and Coach German at Jim Stone’s annual WinterFest! From helping with setup to working the games, our students showed up, worked hard, and represented Carl Stuart well!
+
+One of the most important things we strive to teach our D3/G3 students is the value of serving others and giving back to their community. We are so proud of these students for putting that into action!
+
+A big thank you to Jim Stone for allowing our students to be part of such a magical day! 💙
+
+#WeAreCarlStuart #ChampionsForKids
+
+### 2026-12-10 · Carl Stuart Middle School (id 14052503)
+
+🐝 We had the pleasure of hosting Jay Knudsen, former beekeeper, who shared with our students all about beekeeping and why bees play such an important role in our environment! 🌼
+
+Students learned how they can help protect and support the bee population and even got to enjoy a honey tasting featuring honey from Jay’s own bees! 🍯
+
+This hands-on learning experience is part of our efforts to become a School of Conservation through Arkansas Game and Fish. We are excited to continue finding ways to help our students connect with and care for the world around them! 🌎💙
+
+Check out Jay's presentation here: https://drive.google.com/file/d/1mlcb7uEV5eREsBKW8wykKCmiT-Rg1h--/view?usp=sharing
+
+#WeAreCarlStuart #WeAreConway #ChampionsforKids
+

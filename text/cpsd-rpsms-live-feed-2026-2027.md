@@ -1294,3 +1294,39 @@ They hit the lanes to compete next week—drop a 🎉 or 🎳 in the comments to
 
 #WeAreSimon #SimonStrong #RaisingTheStandard
 
+### 2026-12-08 · Angel Moix (id 14026822)
+
+🎉 Huge congratulations to our amazing Reading Interventionist, Mrs. Castles, on being selected as the Horace Mann Teacher of the Month by Misty Givens! 🍎📚 Thank you for your endless dedication to helping our students grow, build confidence, and fall in love with reading. We are so lucky to have you on our team! 👏✨
+#SimonStrong #WeAreSimon #RaisingTheStandard
+
+### 2026-12-08 · Angel Moix (id 14031023)
+
+Reminder!!! 
+Tonight is the Night!!
+
+We are excited to invite our Simon Middle School families to join us for Reading Around the World: Family Literacy Night! This will be a fun evening of exploring different countries, celebrating cultures, and encouraging a love of reading!
+
+🌎 Event Details
+Date: Tuesday, December 8, 2026
+Time: 5:30–7:00 PM
+Location: Simon Middle School Cafeteria
+
+A few exciting things to look forward to:
+📚 Book Fair on Campus! Families will have the opportunity to shop our school book fair during the event.
+🌍 Reading Around the World! Students will use their reading passports as they travel from country to country, completing activities along the way.
+🎁 Door Prizes! Families will have opportunities to win door prizes at the end of the evening.
+🏆 Grade-Level Attendance Challenge! The grade level with the highest attendance at Family Literacy Night will earn an EXTRA RECESS! Let's see which grade can bring the most families!
+
+### 2026-12-10 · Angel Moix (id 14057940)
+
+Get ready to spread some festive cheer! Student Council is excited to kick off our Winter Spirit Week from December 14–18. 
+
+Check out the daily themes so you can plan your outfits:   
+Monday, Dec. 14: Holiday Hat Day ($1)   
+Tuesday, Dec. 15: Dress as Anything But Santa Day   
+Wednesday, Dec. 16: Dress as a Christmas Tree Day   
+Thursday, Dec. 17: Holiday Movie Character Day   
+Friday, Dec. 18: Holiday PJs ($1)   
+
+Don't forget to bring your $1 on Monday and Friday to participate! Let’s finish the semester strong and show off that holiday spirit! 🎄🎅❄️
+

@@ -1095,3 +1095,19 @@ In Person: Central Administration Building - Overflow at CHS lecture Hall
 
 Agenda: CPSD School Board Information - https://www.conwayschools.org/page/schoolboard
 
+### 2026-12-08 · Conway Public Schools (id 14029230)
+
+The Conway Public Schools Board of Education will hold their regular December Board Meeting today, December 8th, starting at 5:01 p.m. in the District Administration Building Board Room.  Please take note of the time change from our usual time of 6:00pm to 5:01pm. 
+ Livestream: Access the broadcast on the CPSD YouTube Channel - https://www.youtube.com/channel/UCZhJym4G3x-JcQMQsGrjgBQ 
+In Person: Central Administration Building - Overflow at CHS lecture Hall - When Board room is at capacity, overflow will not be permitted in the lobby area. Instead, overflow seating is available in the CHS lecture hall. Please enter through the east side of the main CHS building, just to the left of the roundabout near the Wampus Cat statue. 
+Agenda: CPSD School Board Information - https://www.conwayschools.org/page/schoolboard
+
+### 2026-12-10 · Conway Public Schools (id 13377926)
+
+💡 INSIDE THE PLAYBOOK: Did You Know? 🏫
+Did you know CPSD educators recently gathered for "Behavior 101: Back to the Basics," a hands-on session focused on intentionally teaching rules, routines, and expectations?
+
+Our teachers collaborated to create a practical 10-day reference guide (by teachers, for teachers) to support smooth, positive classroom environments right from day one. Great teamwork leads to great classrooms! 💙🐾
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+

@@ -1208,3 +1208,43 @@ https://pci.jotform.com/form/263227536783162
 
 https://pci.jotform.com/form/263227536783162
 
+### 2026-12-05 · Ida Burns Elementary (id 13990451)
+
+🎅🏼🎄Here is our Christmas Dress Up calendar. We hope you can participate! 🎄🎅🏼
+
+### 2026-12-06 · Ida Burns Elementary (id 13990492)
+
+🎄 Let the Christmas fun begin! 🎅
+
+We’re celebrating **10 Days of Christmas Dress-Up Days** at Ida Burns to help our Little Cats get into the Christmas spirit! ❤️💚
+
+Join us for 10 days of festive outfits, holiday cheer, and Christmas fun! We can't wait to see our Little Cats dressed up and spreading Christmas joy!
+
+Tomorrow is wear red and green! 
+
+Let the countdown to Christmas begin! 🎄🐾✨
+
+### 2026-12-07 · Ida Burns Elementary (id 14024286)
+
+🎄🧦 Tomorrow is **Jingle Toes Day!** 🧦🎄
+
+Break out those silly, sparkly, colorful Christmas socks! We can't wait to see all the festive feet walking the halls of Ida Burns tomorrow! Let's spread some Christmas cheer from our heads to our toes! ❤️💚
+
+### 2026-12-08 · Ida Burns Elementary (id 14035631)
+
+❤️🤍 Tomorrow is Candy Cane Lane! 🤍❤️
+
+Wear your favorite red and white to help us spread some sweet Christmas cheer! We can’t wait to see our Little Cats dressed in their candy cane colors! 🎄🐾
+
+### 2026-12-09 · Ida Burns Elementary (id 14048159)
+
+❄️ Walking in a Winter Wonderland! ❄️
+
+Tomorrow, let’s turn Ida Burns into a winter wonderland! Wear your **blue, white, or silver** and show off your Christmas spirit! We can’t wait to see our Little Cats sparkle! 💙🤍☃️✨
+
+### 2026-12-10 · Ida Burns Elementary (id 14058288)
+
+🦌 Oh, deer! It’s time for some reindeer fun! 🔴
+
+Tomorrow, dress up like a reindeer or wear your favorite reindeer attire! Grab those antlers, red noses, and festive shirts as we continue our Christmas dress-up days. We can't wait to see our adorable Little Cats transform into Santa's reindeer! 🎄❤️🐾
+

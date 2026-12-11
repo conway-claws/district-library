@@ -4444,3 +4444,216 @@ Room 363. You Must attend. If you need a WIN Pass come by Coach Frazier's room b
 
 The Cats battle back from down 10 in the 3rd to defeat Sylvan Hills 66-60!
 
+### 2026-12-04 · Conway Athletics (id 13994521)
+
+GAME DAY 🚾 🏀
+
+Lady Cats are headed to Texas! 
+
+Red River Hoopfest 😤
+
+🆚 Duncanville, TX High School
+
+📍Texas High School
+
+⏰ 6:30 pm
+
+### 2026-12-04 · Canaan Groesbeck (id 13994007)
+
+Swim team results from last night! Boys finished 1st and Girls finished 2nd! Way to go, Cats! 
+High Point Award: Ruby McDonnell and Van Pruitt
+
+### 2026-12-04 · Conway High School (id 13995601)
+
+🧪 Chemistry in Action at UCA! ⚗️
+
+Our Organic Chemistry students recently took their learning beyond the classroom with a field trip to the University of Central Arkansas!
+
+Students got hands-on experience distilling and isolating cinnamon oil, then used IR and NMR spectroscopy to determine whether the cis or trans isomer of cinnamaldehyde was produced. They also toured UCA's Chemistry Department and created their own organic acid-base drawings to take home!
+
+A great opportunity to put chemistry into practice, explore new possibilities, and experience science at the college level! 🔬
+
+#WampusCats #ChemistryInAction #FutureScientists
+
+### 2026-12-04 · Conway Athletics (id 13997647)
+
+One week from today! Come see the fastest growing sport in the WORLD! And cheer on our Lady Cats at the Footprints Floors Lady Cat Invitational! 
+Get your tickets on GoFan! 
+
+https://gofan.co/event/7131417?schoolId=AR4663
+
+### 2026-12-04 · Conway Athletics (id 14005227)
+
+Lady Cat Wrestling go to The Central Classic and comes away their highest finish ever! Champions! Congrats ladies!
+
+### 2026-12-05 · Conway Athletics (id 13997683)
+
+Saturday December 12 at Buzz Bolding Arena, come support Conway Wrestling as they host the PCSI Conway Invitational! Tickets are on GoFan! https://gofan.co/event/7131423?schoolId=AR4663
+
+### 2026-12-05 · Conway Athletics (id 14006519)
+
+GAME DAY 🚾🏀
+📍Texas High School
+Red River Hoopfest 
+⏰3:30pm 
+🆚Muskogee, OK
+
+### 2026-12-07 · Conway Athletics (id 13998798)
+
+Tons of opportunity to support our Wampus Cat athletes!
+
+### 2026-12-07 · Conway Athletics (id 14016307)
+
+Conway Wrestling went to the Central Classic and had a GREAT weekend! Girls come away as Overall Champions and Guy's brought home several medalists!
+
+### 2026-12-07 · Conway High School (id 14023357)
+
+We are asking for support from our wonderful parents and community members to help us show our teachers just how much we appreciate them this holiday season.
+
+We are putting together holiday grazing tables for our teachers and would love your help! There are two ways you can contribute:
+
+Sign up to bring an item: Use the Signup Genius link below to choose an item.
+
+Shop our Amazon Wishlist: Prefer to have something shipped directly to us? You can send an item straight to the school using our wishlist.
+
+We are also looking for 2–3 parent volunteers to help man the grazing tables on Wednesday, December 16th. If you are interested in volunteering or would like more information, please contact Catherine Wood at woodt@conwayschools.info.
+
+Signup Genius:
+https://www.signupgenius.com/go/20F0C4CAAAC2CAAFCC25-67926212-chschristmas#/
+
+Amazon Wishlist:
+https://www.amazon.com/hz/wishlist/ls/8FV7FS9J37DH?ref_=wl_share
+
+### 2026-12-08 · Canaan Groesbeck (id 14026234)
+
+Wampus Cat swim and dive had their Christmas party last night!
+
+### 2026-12-08 · Conway High School (id 14031771)
+
+🍩 Funcember is off to a sweet start! 🎄
+
+December is all about showing our Conway High School teachers and staff a little extra appreciation, and we kicked off our Funcember celebrations yesterday with a donut breakfast! A little holiday spirit and some sweet treats for the people who make CHS special.
+
+A HUGE thank-you to the local businesses who helped make our morning extra sweet by generously donating donuts! We appreciate your kindness and support of our Wampus Cat family!
+
+🍩 Shimmery Donuts
+🍩 L M Donuts
+🍩 Love’s Donuts & Gourmet Sandwiches
+🍩 Love’s Donuts – Oak Street
+🍩 Good Neighbor Lawn Care
+
+Thank you for helping us celebrate our amazing teachers and staff and making Funcember a little sweeter! 💙🤍
+
+#WampusCatFamily #Funcember #CommunitySupport
+
+### 2026-12-09 · Conway High School (id 14033330)
+
+🔬 Science Department Spotlight! 🧪
+
+The Conway High School Science Department is made up of passionate educators with diverse backgrounds, degrees, and experiences who bring a wealth of knowledge to their classrooms. This team shares a genuine enthusiasm for science, a love of working with students, and a strong sense of community.
+
+
+Collaboration is a big part of what makes this department special. Whether sharing ideas for engaging learning activities, exploring new ways to incorporate their recently acquired classroom whiteboards, or gathering for daily lunch in Mrs. Bowden's room, these teachers genuinely enjoy learning from and supporting one another. Their commitment to students extends beyond the classroom through opportunities like the Science Helpers program, which gives students valuable hands-on lab experience while helping keep the department running.
+
+
+Above all, this team is passionate about science and, even more importantly, their students. They challenge young minds, encourage curiosity, and work together to help every student reach their potential. We're proud of the people behind the learning in our Science Department!
+
+
+#WampusCatPride #CHSScience #BetterTogether
+
+### 2026-12-09 · Conway Athletics (id 14040116)
+
+GAME DAY 🚾 🏀
+
+📍Springdale High School 👉🏾 Reddog Invitational
+
+🆚 Shiloh Christian
+
+⏰ 6:30pm
+
+👩🏽‍💻 https://fan.hudl.com/usa/ar/conway/organization/8644/conway-high-school/watch?b=QnJvYWRjYXN0NTA2MTUwMQ==
+
+### 2026-12-09 · Conway High School (id 14039406)
+
+🧪 Biology in Action!
+
+Mrs. Branscum's Biology students explored how cells maintain homeostasis by modeling different types of solutions and observing how cells respond when exposed to each one. Through hands-on learning, students brought the concepts of osmosis and cellular balance to life!
+
+#CHSScience #BiologyInAction #HandsOnLearning #WampusCats
+
+### 2026-12-09 · Conway High School (id 14045828)
+
+🚨💈 PARENTS, SPOTS ARE FILLING FAST!
+
+Don’t miss out on our 2nd Annual Free Haircut & Hair Event this Friday! Picture Perfect barbers are returning to provide FREE haircuts, and we’ll also have a stylist offering edge touch-ups and trims for our young ladies!
+
+Spots are LIMITED, so sign your student up TODAY before they’re gone!
+
+🐾 Let’s get our Wampus Cats looking fresh!
+
+https://docs.google.com/forms/d/e/1FAIpQLSc2Xk6eYYMzbua5G-TZ539e2gkd7jaq7lv1sjVCi69MhbZg0Q/viewform?usp=dialog
+
+### 2026-12-09 · Conway High School (id 14029129)
+
+CHS JROTC Special Event Notice! 🚁
+
+CHS will host Black Hawk helicopters on the front lawn Thursday morning, December 10, from 8:00 a.m. until 11:30 a.m. as part of a JROTC-sponsored event for students. Please be aware of their presence on campus during this time.
+
+Traffic Advisory: The front drive will be closed to all traffic during the event. Thank you for your patience and cooperation!
+
+### 2026-12-09 · Conway Athletics (id 14048139)
+
+Lady Cats win on the road! 🚾🏀
+
+### 2026-12-10 · Canaan Groesbeck (id 14041502)
+
+Last chance to see our Swim & Dive team before Christmas Break! They are competing today at Hendrix. Good luck, Cats! 
+
+GoFan: https://gofan.co/event/7147290?schoolId=AR4663
+
+### 2026-12-10 · Conway High School (id 14053162)
+
+💙 A WELL-DESERVED RECOGNITION! 🏆
+
+Congratulations to Dr. Worley on being named the National Principals Association’s 2027 State Advocacy Champion of the Year for Arkansas!
+
+Dr. Worley's commitment to advocating for students, supporting educators, and creating opportunities for our Wampus Cats makes a difference in our school and community every day.
+
+We are grateful for her leadership and proud to see her dedication recognized. 🐾💙
+
+The national winner will be announced February 6, 2027, at the National Education Leadership Awards.
+
+#WampusCatPride #EducationalLeadership #StudentAdvocacy
+
+### 2026-12-10 · Conway Athletics (id 14055676)
+
+GAME DAY 🚾🏀
+
+📍Springdale HS 👉🏽 REDDOG Invitational
+
+⏰ 7:30 pm
+
+🆚 Van Buren 
+
+🔗 https://fan.hudl.com/_/_/_/organization/_/_/watch?b=QnJvYWRjYXN0NTA2MTUzMw==
+
+### 2026-12-10 · Conway High School (id 14053258)
+
+📚 YEARBOOKS ARE ON SALE!
+
+Make sure you have a way to remember all the moments, memories, and milestones of this school year! 🎉 Order your Conway High School yearbook today and take advantage of flexible payment options.
+
+💳 Payment options include Apple Pay, Afterpay, Cash App, PayPal, Venmo, and credit/debit cards.
+
+📲 Order online: http://jostensyearbooks.com?ref=A00319100
+
+You can also scan the QR code on the flyer to place your order!
+
+Don't miss out on a year full of Wampus Cat memories! 🐾💙
+
+#ConwayHighSchool #WampusCatPride #Yearbook2027
+
+### 2026-12-10 · Conway Athletics (id 14060258)
+
+The Lady Cats hand Van Buren their first loss of the season with a 42-39 victory! 🚾🏀
+

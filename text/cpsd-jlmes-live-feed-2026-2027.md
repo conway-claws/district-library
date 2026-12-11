@@ -1487,3 +1487,73 @@ New words, new worlds! 📖💛 Thank you to the Conway Morning Rotary Club for 
 
 #JuliaLeeMoore #WeAreJLM #ConwayMorningRotaryClub
 
+### 2026-12-04 · Julia Lee Moore Elementary (id 13954214)
+
+Happy Friday! All smiles in the classroom today! 😄✨
+
+#JuliaLeeMoore #WeAreJLM #HappyFriday
+
+### 2026-12-07 · Julia Lee Moore Elementary (id 13954390)
+
+Busy minds and big smiles in the library! 📚🧩 Our kindergarteners had a blast with hands-on learning and games. 
+
+#JuliaLeeMoore #WeAreJLM #Kindergarten #LibraryTime
+
+### 2026-12-08 · Julia Lee Moore Elementary (id 14013853)
+
+Headphones on, brains engaged! 🎧💻✨
+
+#JuliaLeeMoore #WeAreJLM #ThirdGrade
+
+### 2026-12-09 · Julia Lee Moore Elementary (id 14021369)
+
+Hands-on learning in the art room! Our young artists learned about texture by experimenting with textured rollers and bold colors. 🖌️💙
+
+#JuliaLeeMoore #WeAreJLM #SecondGrade #Art
+
+### 2026-12-10 · Julia Lee Moore Elementary (id 14015081)
+
+Putting their problem-solving and engineering skills to the test in the library! 💡🔧
+
+#JuliaLeeMoore #WeAreJLM #FourthGrade #Library
+
+### 2026-12-10 · Julia Lee Moore Elementary (id 14051270)
+
+JLM choir will not meet this afternoon and is dismissed for the remainder of the semester. Please make arrangements for a regular dismissal.
+
+Mark your calendars because after-school choir practice will resume Tuesday, January 12th. Thank you!
+
+### 2026-12-10 · Julia Lee Moore Elementary (id 14052472)
+
+❤️ A LITTLE EMPATHY CAN MAKE A BIG DIFFERENCE! ❤️
+
+Our counseling word of the month is EMPATHY! This month, our students have been learning about what it means to put ourselves in someone else's shoes, recognize when others may be struggling, and show kindness through our actions. We recently read Maddi's Fridge by Lois Brandt, a wonderful story that reminds us that not every family has the same resources and that sometimes people around us need a little extra help. Now, it's our turn to put empathy into action! 🥫❤️
+
+NEXT WEEK (December 14-18), we will be hosting a SCHOOL-WIDE FOOD DRIVE!
+
+All donations will be used to support our school food pantry and local food pantries throughout our community, helping provide food for families who may be experiencing difficult times. We want our students to understand that empathy is more than just feeling for someone else. It's about taking action to make a difference! Every can, box, and donation is an opportunity to show kindness, care for our neighbors, and remind others that they are not alone. Let's come together as a school community and show what it means to have a BIG heart! ❤️
+
+BE KIND. SHOW EMPATHY. MAKE A DIFFERENCE!
+
+Thank you for helping us take care of one another! 🥫❤️
+
+### 2026-12-10 · Julia Lee Moore Elementary (id 14057447)
+
+Today, JLM’s very own Mustang Singers performed at the State Capitol, and they sounded incredible! So proud of our students for representing JLM with such talent and spirit. 👏💙 
+
+#JuliaLeeMoore #WeAreJLM #MustangSingers
+
+### 2026-12-10 · Julia Lee Moore Elementary (id 14051508)
+
+Get ready to deck the halls! 🎄✨ Next week is Holiday Spirit Week at JLM, and we're bringing the festive fun all week long! Here is what to wear each day:
+
+❤️ Monday: Merry & Bright Monday — Wear red, green, or your favorite holiday colors!
+
+🎅 Tuesday: Santa's Helpers Day — Top it off with Santa hats, reindeer antlers, elf hats, or anything holiday-themed!
+
+💚 Wednesday: Grinch Day — Go all out in green from head to toe!
+
+🧶 Thursday: Ugly Sweaters Day — Show off your funniest, silliest, or most festive holiday sweater or shirt!
+
+💤 Friday: Pajama Day — Wrap up the week in your favorite cozy holiday pajamas!
+

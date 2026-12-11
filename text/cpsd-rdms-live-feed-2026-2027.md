@@ -1691,3 +1691,77 @@ The best part? Getting to enjoy our hard work with a sweet little treat at the e
 
 A little learning, a little creativity, and a whole lot of Christmas fun with our Caring Cats! ❤️🎅
 
+### 2026-12-04 · Matthew Kelly (id 14002809)
+
+🎄☕ **RDMS JINGLE & MINGLE IS ALMOST HERE!** ☕🎄
+
+We invite all of our RDMS families to join us for our **2nd Annual Jingle & Mingle** on Monday, December 7!
+
+Bring the family and enjoy an evening filled with Christmas fun, holiday cheer, and plenty of opportunities to make memories together!
+
+🎨 Holiday Crafts  
+📸 Photo Booth  
+🎤 Student Performances  
+✉️ Letters to Santa  
+🍿 FREE Popcorn & Hot Chocolate  
+🎟️ Holiday Raffles  
+🎄 Custom 3D-Printed Ornaments  
+🎸 LIVE BAND playing your favorite holiday songs!
+
+📅 **Monday, December 7, 2026**  
+⏰ **5:00–7:00 PM**  
+📍 **RDMS Cafeteria & Gym**
+
+Whether you're coming for the music, crafts, hot chocolate, or just to spend time with our school family, we can't wait to see you!
+
+❤️ Let's kick off the holiday season together!
+
+**WE HOPE TO SEE YOU THERE!** 🎅🎄
+
+#RDMS #JingleAndMingle #TeamConway #ChristmasAtRDMS
+
+### 2026-12-07 · Rachel Fowler (id 14012758)
+
+🎄☕ **RDMS JINGLE & MINGLE IS  HERE!** ☕🎄
+
+We invite all of our RDMS families to join us for our **2nd Annual Jingle & Mingle** on Monday, December 7!
+
+Bring the whole family and enjoy an evening filled with Christmas fun, holiday cheer, and plenty of opportunities to make memories together! Everyone is welcome!
+
+🎨 Holiday Crafts  
+📸 Photo Booth  
+🎤 Student Performances  
+✉️ Letters to Santa  
+🍿 FREE Popcorn & Hot Chocolate  
+🎟️ Holiday Raffles  
+🎄 Custom 3D-Printed Ornaments  
+🎸 LIVE BAND playing your favorite holiday songs!
+
+📅 **Monday, December 7, 2026**  
+⏰ **5:00–7:00 PM**  
+📍 **RDMS Cafeteria & Gym**
+
+Whether you're coming for the music, crafts, hot chocolate, or just to spend time with our school family, we can't wait to see you!
+
+❤️ Let's kick off the holiday season together!
+
+**WE HOPE TO SEE YOU THERE!** 🎅🎄
+
+#RDMS #JingleAndMingle #TeamConway #ChristmasAtRDMS
+
+### 2026-12-08 · Rachel Fowler (id 14036230)
+
+🎳 RDMS UNIFIED BOWLING! 🎳
+
+Our RDMS Unified Bowling team hit the lanes Monday for practice as we get ready for the STATE TOURNAMENT TOMORROW! 🏆
+
+These athletes have been working hard, building skills, encouraging teammates, and getting ready to represent RDMS! We are so proud of their dedication, teamwork, and sportsmanship. ❤️
+
+Tomorrow is their time to shine! Help us cheer them on and send lots of good luck wishes as they head to state!
+
+LET’S GO, WAMPUS CATS! 🐾🎳
+
+### 2026-12-09 · Conway Athletics (id 14046528)
+
+Ruth Doyle Girls Basketball hustlers last week were Amie Burton, Finley Franklin, Sophia Jimenez, and Camille McVay.
+

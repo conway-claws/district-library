@@ -858,3 +858,33 @@ Let the holiday fun begin! 🎄☃️💙🐾
 
 Sallie Cone Preschool ❤️
 
+### 2026-12-07 · Sallie Cone Preschool (id 14017816)
+
+🍂🍁 Leaf Piles & Lots of Smiles! 🍁🍂
+
+Playground 1 is full of fun as our Sallie Cone preschoolers enjoy playing in all the fallen leaves! From exploring and crunching to tossing leaves and sharing giggles with friends, we are making the most of this beautiful fall weather! 🍃🥰
+
+So much fun, so many smiles, and wonderful memories being made! 💙🐾
+
+#SallieConePreschool #LearningThroughPlay #LittleMomentsBigMemories
+
+### 2026-12-08 · Sallie Cone Preschool (id 14018251)
+
+🐾🪨 A pet of their very own! ❤️
+
+In our Furry, Feathered, and Fantastic Room, we are learning all about pets! The children got creative as they designed their very own pet rocks. They decorated them, added their own special touches, and even gave their new little friends names! 🐶🐱🐾
+
+Through this fun activity, our little learners practiced creativity, fine motor skills, imagination, and language skills. Who knew a simple rock could become such a special pet? 🥰
+
+#SallieConePreschool #LearningThroughPlay #PetRockFun
+
+### 2026-12-08 · Sallie Cone Preschool (id 14034662)
+
+🎄✨ Our front office is looking extra festive and full of holiday cheer! ❤️🎅
+
+A big thank-you to two of our wonderful staff members, Mrs. Mar and Ms. Walker, for their creativity and hard work in making our front office decorations so beautiful! You ladies did a fantastic job, and it looks SO festive! 🎁❄️
+
+Thank you for helping make Sallie Cone Preschool merry and bright! 🐾❤️💚
+
+#SallieConePreschool #HolidayCheer #MerryAndBright
+

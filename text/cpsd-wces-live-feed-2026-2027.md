@@ -1902,3 +1902,19 @@ Congratulations to our December Teacher of the Month, Mrs. Brown, and our Employ
 
 We are so blessed by both of you daily and appreciate all you do for WCE students and staff! ❤️
 
+### 2026-12-04 · Jenna Havlik (id 13994994)
+
+Every Little Cat Day at school counts and every school day is an opportunity to learn, grow, and shine! Congratulations to these students for winning our first “Lucky Duck” attendance incentive!
+
+### 2026-12-07 · Jenna Havlik (id 14022301)
+
+4th grade students enjoyed playing "Reindeer Games" and "breaking out of the box" today in library!
+
+### 2026-12-07 · Jenna Havlik (id 14023332)
+
+The Woodrow Cummins Choir had the best morning representing our school at the State Capitol! They sang beautifully and had a blast spreading Christmas Cheer! ✨🎄🎶
+
+### 2026-12-10 · Jenna Havlik (id 14054700)
+
+Thank you Antioch Church for providing a sweet treat for our staff!
+

@@ -2360,3 +2360,39 @@ Let's spread some Christmas magic throughout CLE!
 
 Remember to follow school dress code. No props, please!
 
+### 2026-12-04 · Carolyn Lewis Elementary (id 13996054)
+
+📢 The weekly Cat Courier is here! 🎉 Check your email, text messages, or the Conway Schools app for the link to this week’s CLE newsletter. Stay in the know with all things CLE! 💙 #WeAreCLE
+
+### 2026-12-07 · Carolyn Lewis Elementary (id 14016763)
+
+🐾 Calling all CLE Little Cats!
+
+We're excited to announce that Carolyn Lewis Elementary will be the pilot school for Little Cat Quest, an optional, fun, web-based learning game that makes practicing reading and math at home feel like play!
+
+📚 LEARN – Complete grade-level learning activities to earn game tickets.
+
+🎮 PLAY – Use tickets to play games and earn fish.
+
+🐱 GROW – Feed your Little Cat, level up, and work toward becoming a legendary six-legged Wampus Cat!
+
+Students can even Build Their Little Cat Crew by unlocking collectible Little Cat versions of their favorite CLE teachers and staff!
+
+💙 Parents, be on the lookout for a flyer coming home! It will include everything you need to create your child's account and start playing at home.
+
+We're excited for our CLE families to be the first to experience Little Cat Quest!
+
+#LittleCatQuest #CLELittleCats #LearnPlayGrow
+
+### 2026-12-10 · Carolyn Lewis Elementary (id 13812626)
+
+❄️🎄 TODAY IS THE DAY! 🎄❄️
+
+It's time for CLE Winter Wonderland! Join us TONIGHT from 5:00–6:30 PM for an evening of holiday fun and winter magic!
+
+✨ Don't forget! This year’s event will be a WALK-THROUGH event instead of a drive-through!
+
+We can't wait to see all of our Little Cats and their families! 💙🐾
+
+#WeAreCLE
+
