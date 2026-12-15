@@ -11,11 +11,11 @@ drive_kind:
 rights: public-web
 text:
 retrieved:
-verified: 2026-12-08
+verified: 2026-12-15
 status: current
 tags: [school-board, meeting-stream]
 date: 2023-01-10
-last_check: 2026-12-08
+last_check: 2026-12-15
 fail_since:
 fail_reason:
 ---
