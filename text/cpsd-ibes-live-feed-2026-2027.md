@@ -1248,3 +1248,55 @@ Tomorrow, let’s turn Ida Burns into a winter wonderland! Wear your **blue, whi
 
 Tomorrow, dress up like a reindeer or wear your favorite reindeer attire! Grab those antlers, red noses, and festive shirts as we continue our Christmas dress-up days. We can't wait to see our adorable Little Cats transform into Santa's reindeer! 🎄❤️🐾
 
+### 2026-12-13 · Ida Burns Elementary (id 14077789)
+
+💚❤️ **Tomorrow is GRINCHMAS at Ida Burns!** ❤️💚
+
+Get ready for some Grinchy Christmas fun! Wear green or dress up as your favorite character from *The Grinch!*
+
+We can’t wait to see our Little Cats spreading Christmas cheer and making hearts grow three sizes! 💚🎄🐾
+
+### 2026-12-14 · Ida Burns Elementary (id 14092148)
+
+✨🎄 Tomorrow is Tinsel Tuesday! 🎄✨It's time to sparkle, shimmer, and shine! Break out the sequins, glitter, tinsel, metallics, and all things bright and shiny! 🌟Let's see our Little Cats light up the halls with Christmas cheer! We can't wait to see everyone sparkle! 💙🐾#TinselTuesday #ChristmasSpirit #LittleCatsShine
+
+### 2026-12-15 · Conway Public Schools (id 13377592)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Ida Burns Elementary (id 14099810)
+
+Papa John's Pizza Fundraiser TODAY! Use the promo code DOUGH to get 30% off! We earn 20% of what we make!
+
+### 2026-12-15 · Ida Burns Elementary (id 14107650)
+
+🎅🎄 **Calling all of Santa’s Little Helpers!** 🎄🎅
+
+Tomorrow is Santa’s Helper Day at Ida Burns! Wear your favorite festive hat or holiday headband and help us spread some Christmas cheer! 
+
+We can’t wait to see our adorable little elves, reindeer, and Santa’s helpers! ❤️💚
+
+\#ChristmasAtIdaBurns #SantasLittleHelpers #LittleCatsBigChristmasSpirit
+
+### 2026-12-16 · Caroline Baker (id 14114801)
+
+Please make sure to bring your ID today for Classroom Parties. We will scan IDs today as you enter the building. Parties start at 2:00. We will start scanning IDs at 1:30 to allow timely entry into parties at 2:00. Please be patient with staff as we navigate class parties with our new check in system.
+
+### 2026-12-16 · Conway Public Schools (id 14098699)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+
+### 2026-12-16 · Ida Burns Elementary (id 14121817)
+
+Bring out those ugly Christmas sweaters! Tomorrow is your day to shine!!!
+

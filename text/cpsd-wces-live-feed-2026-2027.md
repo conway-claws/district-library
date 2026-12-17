@@ -1918,3 +1918,61 @@ The Woodrow Cummins Choir had the best morning representing our school at the St
 
 Thank you Antioch Church for providing a sweet treat for our staff!
 
+### 2026-12-11 · Jenna Havlik (id 14070595)
+
+We are so thankful for the guest readers we had today!! Thank you for taking the time out of your day to make a special memory for our students!
+
+### 2026-12-11 · Jenna Havlik (id 14072444)
+
+Mrs. Brown's class had the sweetest guest reader today! The class was treated to delicious cookies and gifted two new Christmas books for our classroom library.
+
+### 2026-12-11 · Morgan Roberts (id 14072409)
+
+Mrs. Roberts’ class had a blast on the first grade field trip today!
+
+### 2026-12-11 · Morgan Roberts (id 14074033)
+
+Ms. Tipton’s class had a fun-filled Friday with a field trip to the movies and special guest readers!
+
+### 2026-12-14 · Jenna Havlik (id 14089802)
+
+🎉💙 Congratulations to Mrs. Lute, our 2027–2028 Woodrow Cummins Elementary Teacher of the Year! 💙🎉
+
+We are so excited to celebrate Mrs. Lute and this well-deserved honor! Her dedication, passion for teaching, and love for her students make a lasting impact on our Little Cats each and every day.
+
+We are incredibly grateful to have Mrs. Lute as part of our WCE family! Please join us in congratulating her on this wonderful recognition! 🐾💙
+
+#WCELittleCats #TeacherOfTheYear
+
+### 2026-12-15 · Conway Public Schools (id 13377593)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Morgan Roberts (id 14106663)
+
+Mrs. Roberts' class had a blast decorating cookies and practicing their writing skills! Thanks, Mrs. Vest!
+
+### 2026-12-15 · Jenna Havlik (id 14108117)
+
+WCE Choir joined forces with JSE Choir for an incredible performance! Together, these talented students proudly sang our National Anthem and delivered an amazing halftime performance! We are so proud of them and grateful for the opportunity to share the court together! ❤️🎶 Core memories were definitely made! 
+
+A huge thank you to the families who supported your students in this amazing opportunity on a school night! I know how busy we all are and appreciate you all so much! -Mrs. Sorrells
+
+### 2026-12-16 · Woodrow Cummins Elementary (id 14114246)
+
+Our Running Club members wrapped up the semester with a cookie party, so there will be no running club after school today.  Practice resumes February 3rd! Merry Christmas!
+
+### 2026-12-16 · Conway Public Schools (id 14098700)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

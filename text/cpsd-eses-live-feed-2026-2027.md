@@ -745,3 +745,21 @@ CPSD family! Our CATS in Community Food Drive is for our school families who are
 🍝 Pantry Staples & Meals: Mac and cheese, pasta, pasta sauce, instant mashed potatoes, ramen noodles, boxed meal kits
 🥫 Sides & Breakfast: Canned vegetables, canned fruit, applesauce, crackers, granola bars, cereal, breakfast barsPlease ensure all food items are sealed and within their expiration dates!CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. Every donation makes a difference, and together, we can help make this Holiday Break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!
 
+### 2026-12-15 · Conway Public Schools (id 13377598)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-16 · Conway Public Schools (id 14098705)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

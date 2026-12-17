@@ -1557,3 +1557,87 @@ Get ready to deck the halls! 🎄✨ Next week is Holiday Spirit Week at JLM, an
 
 💤 Friday: Pajama Day — Wrap up the week in your favorite cozy holiday pajamas!
 
+### 2026-12-11 · Julia Lee Moore Elementary (id 14056807)
+
+Cheering on our peers from the library! 🎶📚 Yesterday, kindergarten tuned in to watch our amazing JLM choir perform at the Capitol. Love seeing our students support one another! 👏💙
+
+#JuliaLeeMoore #WeAreJLM #Kindergarten #MustangSingers
+
+### 2026-12-13 · Julia Lee Moore Elementary (id 14051606)
+
+Get ready to deck the halls! 🎄✨ Holiday Spirit Week at JLM kicks off tomorrow, and we’re bringing the festive fun all week long! Here is what to wear each day:
+
+❤️ Monday: Merry & Bright Monday — Wear red, green, or your favorite holiday colors!
+
+🎅 Tuesday: Santa’s Helpers Day — Top it off with Santa hats, reindeer antlers, elf hats, or anything holiday-themed!
+
+💚 Wednesday: Grinch Day — Go all out in green from head to toe!
+
+🧶 Thursday: Ugly Sweaters Day — Show off your funniest, silliest, or most festive holiday sweater or shirt!
+
+💤 Friday: Pajama Day — Wrap up the week in your favorite cozy holiday pajamas!
+
+### 2026-12-13 · Julia Lee Moore Elementary (id 14057215)
+
+Just a friendly reminder that THIS WEEK (December 14–18), we are hosting our SCHOOL-WIDE FOOD DRIVE! 🥫❤️
+
+Our counseling word of the month is EMPATHY—putting ourselves in someone else's shoes, recognizing when others may be struggling, and showing kindness through our actions. Inspired by Maddi's Fridge by Lois Brandt, our students are putting empathy into action to support families in our community who may need a little extra help.
+
+All donations will go directly toward our school food pantry and local food pantries. Every can, box, and donation is an opportunity to care for our neighbors and remind others that they are not alone. Let's come together as a school community and show what it means to have a BIG heart! ❤️
+
+### 2026-12-14 · Julia Lee Moore Elementary (id 14030751)
+
+Festive fun in the hallways! 🎄 Some mischievous mini Grinches have been hiding around the building, and our students have loved hunting them down! 💚
+
+#JuliaLeeMoore #WeAreJLM #GrinchHunt
+
+### 2026-12-14 · Julia Lee Moore Elementary (id 14083572)
+
+Congratulations to our Teacher of the Month Mrs. Tracy Cossey and Employee of the Month Ms. Itina Williams! Thank you both for your incredible dedication to our school. 🍎👏
+
+A special thank you to Sonic and Misty Givens Agency, LLC for sponsoring these awards and supporting our team! 💙
+
+#JuliaLeeMoore #WeAreJLM #TeacherOfTheMonth #EmployeeOfTheMonth
+
+### 2026-12-15 · Julia Lee Moore Elementary (id 14090728)
+
+Decked out in red and green for Merry & Bright Day! ❤️💚
+
+#JuliaLeeMoore #WeAreJLM #MerryAndBright
+
+### 2026-12-15 · Conway Public Schools (id 13377597)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Julia Lee Moore Elementary (id 14104825)
+
+A huge congratulations to our 2027–2028 Teacher of the Year, Mrs. Jennifer Epps! 🎉🍎 Thank you for your endless dedication, passion, and the difference you make in our students' lives every single day. We are so lucky to have you! 
+
+#JuliaLeeMoore #WeAreJLM #TeacherOfTheYear
+
+### 2026-12-16 · Julia Lee Moore Elementary (id 14104243)
+
+From the workshop to the sleigh—Santa’s whole crew showed up today! 🎁🦌✨
+
+#JuliaLeeMoore #WeAreJLM +#SantasHelpers
+
+### 2026-12-16 · Conway Public Schools (id 14098704)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+
+### 2026-12-17 · Julia Lee Moore Elementary (id 14116384)
+
+All decked out in green with smiles ear to ear—these sweet (and slightly mischievous) friends brought all the Grinch Day cheer! 💚✨
+
+#JuliaLeeMoore #WeAreJLM #GrinchDay
+

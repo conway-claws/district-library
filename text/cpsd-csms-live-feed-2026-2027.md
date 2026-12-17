@@ -1749,3 +1749,83 @@ Check out Jay's presentation here: https://drive.google.com/file/d/1mlcb7uEV5eRE
 
 #WeAreCarlStuart #WeAreConway #ChampionsforKids
 
+### 2026-12-11 · Carl Stuart Middle School (id 14054563)
+
+🎶 Our 6th and 7th grade choirs traveled to the Arkansas State Capitol in Little Rock this week to perform as part of the annual Sounds of the Season holiday series! 🎄✨ We are so proud of these students for sharing their talents and spreading a little holiday cheer. Way to go, Cats! 💙🩷
+
+#WeAreCarlStuart #WeAreConway #ChampionsforKids
+
+### 2026-12-11 · Carl Stuart Middle School (id 14067175)
+
+Our fundraiser is looking AMAZING! We're almost there! We've raised $1,860 toward our $2,000 goal, with just 7 days to go! 🎉
+
+Check out our progress:
+https://dash.dominos.cards/59281
+
+🏆 LET'S CONGRATULATE OUR WEEK ONE $50 GIFT CARD WINNER!
+
+Jaxon (6th grader) sold 32 cards! Way to go, Jaxon! Thank you for helping Carl Stuart Middle School PTO!
+
+🎄 It's the holiday season, and we're asking everyone to help us finish STRONG! We're only $140 away from our goal!
+
+Pizza Professor's 3-Step Checklist:
+🏆Share your personal store link on Facebook, Instagram and other social media.
+🏆Make a fun video with your child's fundraising goal and share it!
+🏆Didn't register? No problem! Share our general store link with family and friends:
+https://store.dominos.cards/59281
+
+🎁 ANOTHER $50 GIFT CARD IS UP FOR GRABS! Our highest REGISTERED seller can win $50 when we sell 100+ cards online!
+
+### 2026-12-14 · Carl Stuart Middle School (id 13978592)
+
+🍕 LAST CHANCE to grab your Domino’s Slice the Price card!
+
+This is the final week to support Carl Stuart Middle School’s fundraiser benefiting teacher appreciation! For just $20, you’ll receive buy-one-get-one-FREE large pizzas at Domino’s through June 30, 2027.
+
+Students can earn prizes for every card they sell, so help them reach their goals! You can purchase online using the link below or by completing the  paper order form.
+
+📅 All paper order forms and money are due to students’ 3rd period (homeroom) teacher by Thursday, December 17.
+
+Don't miss out on a great deal while helping us show our teachers some appreciation! 💙
+
+🍕 Order online: https://dominos.cards/59281?src=social_share
+
+### 2026-12-15 · Conway Public Schools (id 13377605)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Carl Stuart Middle School (id 14103541)
+
+✏️📚 Students in Mrs. Mosley's ELA classes have been working hard to learn the parts of an informative essay!
+
+Recently, students worked in teams to match evidence and elaboration writing examples. They are learning to organize their body paragraphs using the TEEL strategy:
+
+📝 Topic
+🔎 Evidence
+💡 Elaboration
+🔗 Linking Sentence
+
+This is a strategy that will help set our students up for success on the ATLAS Writing Test this spring! Way to go, writers! 💙🧡
+
+#WeAreCarlStuart #WeAreConway #ChampionsforKids
+
+### 2026-12-16 · Conway Public Schools (id 14098711)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+
+### 2026-12-17 · Carl Stuart Middle School (id 14123819)
+
+A huge thank-you to everyone who donated and helped us grow! Together, we’re donating 1,848 craft kits to Arkansas Children’s Hospital.﻿ Your generosity is helping bring creativity and joy to children.﻿ 💛🎨
+
+#WeAreCarlStuart #WeAreConway #ChampionsforKids
+

@@ -1330,3 +1330,51 @@ Friday, Dec. 18: Holiday PJs ($1)
 
 Don't forget to bring your $1 on Monday and Friday to participate! Let’s finish the semester strong and show off that holiday spirit! 🎄🎅❄️
 
+### 2026-12-11 · Angel Moix (id 14061932)
+
+Get ready to spread some festive cheer! Student Council is excited to kick off our Winter Spirit Week from December 14–18. 
+Check out the daily themes so you can plan your outfits:   
+Monday, Dec. 14: Holiday Hat Day ($1)  
+Tuesday, Dec. 15: Dress as Anything But Santa Day   
+Wednesday, Dec. 16: Dress as a Christmas Tree Day  
+Thursday, Dec. 17: Holiday Movie Character Day   
+Friday, Dec. 18: Holiday PJs ($1)   Don't forget to bring your $1 on Monday and Friday to participate! 
+Let’s finish the semester strong and show off that holiday spirit! 🎄🎅❄️
+
+### 2026-12-15 · Conway Public Schools (id 13377604)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Angel Moix (id 13814981)
+
+🎉 Congratulations to our newly elected Simon Middle School Student Council! 🎉We are excited to introduce the student leaders who will represent our school and lead the way this year. Thank you to everyone who ran and participated in the election!🏛️ Executive OfficersStudent Council President: Kate StogsdillStudent Council Vice President: Titus Tinsley📋 7th Grade PositionsClass Secretary: Crosby EberhardPublicity Director: Raegan WilsonActivities Director: Bailey ConnerSpirit Director: Hannah DolanRepresentatives: Kaylee Howell, Paris King📋 6th Grade PositionsClass Secretary: Carter BerryPublicity Director: Hallie HensleyActivities Director: Harrison PeeplesSpirit Director: Oliver LambRepresentatives: Silas Andrews, Jackson Buckley📋 5th Grade PositionsRepresentatives: London Nunez, Leah StogsdillWay to go, Simon Middle School! Let’s make it a great year! 💙💛#WeAreSimon #SimonStrong #RaisingTheStandard
+
+### 2026-12-16 · Angel Moix (id 14112856)
+
+CONGRATULATIONS TO OUR TEACHER OF THE YEAR, MS. HOWARD! 
+We are thrilled to celebrate Ms. Howard, whose unwavering dedication, patience, and kindness make an extraordinary difference in our school every single day!
+
+As a special education teacher, Ms. Howard goes far beyond academics—she equips her students with the confidence, independence, and life skills they need to thrive in the world. She leads with deep compassion while holding high expectations because she truly believes in every single child’s potential.
+
+Here is just a glimpse of what her colleagues had to say in their nominations: 
+ "Education is not simply about preparing students for the next grade level... it is about preparing them for life. Her commitment to making a lasting difference makes her incredibly deserving of this recognition." 
+ "She is more than just a teacher. She is a role model, mentor, and positive influence who makes sure every child feels valued, supported, and encouraged." 
+ "She puts out so much effort to connect with these kids and never complains when it gets rough. She truly deserves it."
+Please join us in the comments to congratulate Ms. Howard and thank her for all that she does for our students! 👏🍎
+
+#WeAreSimon #RaisingTheStandard #SimonStrong
+
+### 2026-12-16 · Conway Public Schools (id 14098710)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

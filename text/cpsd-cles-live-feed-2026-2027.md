@@ -2396,3 +2396,65 @@ We can't wait to see all of our Little Cats and their families! 💙🐾
 
 #WeAreCLE
 
+### 2026-12-11 · Carolyn Lewis Elementary (id 14041192)
+
+📢 The weekly Cat Courier is here! 🎉 Check your email, text messages, or the Conway Schools app for the link to this week’s CLE newsletter. Stay in the know with all things CLE! 💙 #WeAreCLE
+
+### 2026-12-15 · Conway Public Schools (id 13377595)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-16 · Carolyn Lewis Elementary (id 14100042)
+
+🐾 Have you joined Little Cat Quest yet?
+
+Our CLE Little Cats are already learning, playing, and growing! Don't miss out on this fun way for your child to practice grade-level reading and math skills at home.
+
+🏆 Little Cat Leaderboard Spotlight
+
+🥇 Meow – Level 22
+🥈 Mrs. Meow – Level 18
+🥉 Mrs. Shine – Level 18
+
+Way to go, Little Cats! Keep up the great work!
+
+Haven't signed up yet? It's not too late! Send a message to your child's teacher if you need a new flyer with instructions and access codes to get started.
+
+Learn. Play. Grow.
+
+#LittleCatQuest #CLELittleCats #LearnPlayGrow
+
+### 2026-12-16 · Carolyn Lewis Elementary (id 14113572)
+
+🎄🎉 CLE Class Holiday Parties are TOMORROW! 🎉🎄
+
+We can't wait to celebrate the Christmas season with our Little Cats! ❤️💚
+
+Here are the party times and locations:
+
+🎁 Kindergarten: 12:50 PM – In classrooms
+🎁 1st Grade: 1:30 PM – In classrooms
+🎁 2nd Grade: 1:00 PM – In the cafeteria
+🎁 3rd Grade: 2:15 PM – In the cafeteria
+🎁 4th Grade: 12:30 PM – In classrooms
+
+Parents are welcome to attend! Parents must bring your ID and check in at the office before heading to the party.
+
+We look forward to a fun-filled day of holiday cheer! 🎅🎄
+
+#WeAreCLE
+
+### 2026-12-16 · Conway Public Schools (id 14098702)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

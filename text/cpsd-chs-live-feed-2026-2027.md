@@ -4657,3 +4657,188 @@ Don't miss out on a year full of Wampus Cat memories! 🐾💙
 
 The Lady Cats hand Van Buren their first loss of the season with a 42-39 victory! 🚾🏀
 
+### 2026-12-11 · Canaan Groesbeck (id 14062774)
+
+Results from last night's swim meet! Way to go, Cats! Boys and girls with the win!! Congratulations!
+
+### 2026-12-11 · Conway High School (id 14064696)
+
+🌯☀️ Breakfast is always a great way to start the day!
+
+Our teachers and staff enjoyed a delicious breakfast burrito from Don Pepe’s this morning. A big thank-you to Conway Area Apprenticeship for providing breakfast and helping our staff start the day off right! We appreciate your kindness and support! 💙
+
+#WampusPride #CommunitySupport #ThankYou
+
+### 2026-12-11 · Conway High School (id 14065155)
+
+🍎🐾 Congratulations, Brandon Null!
+
+Please join us in congratulating Brandon Null on being named Conway High School's Teacher of the Year! 🎉 This recognition is a reflection of the dedication, passion, and commitment he brings to our students and school community each day.
+
+We are proud to have you as part of the Wampus Cat family! 💙
+
+#CHSWampusCats #TeacherOfTheYear #WampusCatPride
+
+### 2026-12-11 · Conway Athletics (id 14067492)
+
+GAME DAY 🚾🏀
+
+📍Springdale HS 👉🏽 REDDOG Invitational 
+
+🆚 Springdale 
+
+⏰ 4:30pm
+
+🔗 https://fan.hudl.com/_/_/_/organization/_/_/watch?b=QnJvYWRjYXN0NTA2MTU1NA==
+
+### 2026-12-11 · Conway High School (id 14066108)
+
+🏥💙 What opportunities are waiting for you at Conway High School?
+
+Middle school students recently visited our campus to explore the Career and Technical Education (CTE) programs available to them as future Wampus Cats! During their visit to the Medical Professionals space, our Patient Care Tech students put their leadership skills to work by showing visitors around and introducing them to their program.
+
+It's never too early to start exploring your future! 🐾
+
+#CTE #PatientCareTech
+
+### 2026-12-11 · Conway Athletics (id 14073463)
+
+Lady Cats WIN the REDDOG Invitational! 
+
+Huge thank you to Springdale for hosting a great event! 🏆🚾🏀
+
+### 2026-12-12 · Conway Athletics (id 14074229)
+
+Your Lady Cat Wrestlers take second place in the Footprints Floors Lady Conway Invite! Proud of them!
+
+### 2026-12-13 · Conway Athletics (id 14079844)
+
+🏆 REDDOG INVITATIONAL HONORS
+
+⭐ Kylie Johnson – Tournament MVP
+⭐ De’Asia Neal – All-Tournament Team
+
+Congrats, Lady Cats! Well deserved! 🚾🏀
+
+CHARACTER > PROCESS > RESULTS
+
+### 2026-12-14 · Conway Athletics (id 14053722)
+
+Last week before Christmas Break!! Lets Go out and support our student athletes!
+
+### 2026-12-14 · Conway High School (id 14091372)
+
+🎶 A little holiday cheer, courtesy of our Camerata Choir!
+
+On Friday, students and teachers stepped out into the hallways to enjoy an impromptu performance of holiday favorites. It was a fun, festive surprise that brought a little extra music and holiday spirit to the school day! 💙🐾
+
+#WampusCatPride #HolidayCheer #CamerataChoir
+
+### 2026-12-14 · Conway High School (id 14090773)
+
+💻🔋SEMESTER EXAM REMINDER!
+
+If you're taking a semester exam tomorrow or Wednesday, make sure your Chromebook is fully charged and ready to go!
+
+Loaner Chromebooks will NOT be available, so don't forget to plug yours in tonight! 🔌
+
+A little preparation now can save you a lot of stress later. Good luck on your semester exams, Wampus Cats! 💙🐾
+
+### 2026-12-15 · Conway Public Schools (id 13377607)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Conway Athletics (id 14095107)
+
+Over the last 9 days, Buzz Bolding Arena was host to over 800 wrestling matches. Hosting the CBC Mustang Invitational, the Lady Cat Invitational, Conway Invitational, and finally tonight hosting the first ever Jr High/JV Night. These four mats provided not only Conway kids a place to wrestle, but also from Kansas, South Carolina, Tennessee, Oklahoma, Florida, and Missouri. Thanks to all the teams that made all the matches happen!
+
+### 2026-12-15 · Conway High School (id 14097843)
+
+🎄🪅 December Spanish Club Meeting: A Christmas Tradition! 🪅🎄
+
+Last week, Our Spanish Club members celebrated the holiday season by learning about one of the most beloved Hispanic Christmas traditions: the piñata!
+
+Students learned about the history of the piñata and discovered the meaning behind the colors and the different parts of the traditional seven-pointed star piñata (piñata de siete picos).
+
+After learning about its cultural significance, students headed outside for some holiday fun! They took turns trying to break open a piñata filled with a variety of traditional Hispanic candies. Each student was blindfolded while the rest of the club members cheered them on and sang the traditional piñata song!
+
+Of course, no Spanish Club meeting would be complete without enjoying coffee and traditional cookies together. ☕🍪
+
+It was a wonderful afternoon filled with culture, learning, laughter, and holiday cheer! ❤️
+
+¡Feliz Navidad de parte del Club de Español! 🎅🎄
+
+### 2026-12-15 · Conway High School (id 14100572)
+
+🧁 Muffins make Mondays a little sweeter!
+
+Our teachers enjoyed a delicious breakfast treat on the final Monday of the fall semester, thanks to the generosity of CHS parents and members of the Conway community!
+
+A big Wampus Cat thank-you to everyone who helped make the morning a little brighter and gave our teachers one more reason to smile as we wrap up the semester! 💙🐾
+
+### 2026-12-16 · Conway High School (id 14033537)
+
+💻 Where Curiosity Meets Creativity: CHS Computer Science
+
+At Conway High School, Computer Science students go beyond learning about technology – they put their ideas into action! From programming and app development to cybersecurity, game design, and robotics, students gain hands-on experience creating, problem-solving, and tackling real-world challenges.
+
+Behind those opportunities are teachers who encourage students to explore, experiment, and push their skills further. By helping students turn curiosity into skills and ideas into real-world projects, they open the door to possibilities that extend well beyond the classroom.
+
+And their accomplishments speak for themselves! CHS students earned back-to-back Arkansas All-State Coding Champion titles in 2023 and 2024, while Wampus Cat Robotics has qualified teams for the VEX Robotics World Championship three years in a row! 🏆
+
+Through classroom projects, college-level coursework, certifications, programming competitions, cybersecurity challenges, and robotics, students develop skills that extend far beyond the computer screen. Creativity, critical thinking, collaboration, and perseverance are just a few of the tools they carry with them into whatever comes next.
+
+Whether they're experienced coders or simply curious about what's possible, there's a place to explore, create, and compete in Computer Science at CHS.
+
+Think it. Create it. Code it. Compete. Be a Wampus Cat! 🐾
+
+### 2026-12-16 · Conway Athletics (id 14110559)
+
+Conway Baseball team earns a 3.78 GPA for the fall semester
+
+### 2026-12-16 · Conway High School (id 14099893)
+
+📚🎄 Spreading a little holiday cheer through reading!
+
+Last week, members of our Spanish Honorary Society visited Ida Burns and Florence Mattison to share bilingual holiday stories with students! Along with reading together, they handed out candy canes and enjoyed spending time making connections with the younger students.
+
+It was a wonderful way to share the joy of reading, celebrate the season, and show how language can bring people together. We're proud of our students for putting their language skills to work and spreading a little kindness throughout our community!
+
+What a sweet way to make the holidays a little brighter! 💙🐾
+
+### 2026-12-16 · Conway Athletics (id 14115370)
+
+NEXT STOP: TEXAS! 🏀
+
+The Lady Cats are headed to Duncanville, Texas, December 28–30 to compete in the 76th Annual Sandra Meadows Classic!
+
+With 32 teams in the tournament field, the Lady Cats will open play against Weiss (TX).
+
+A great opportunity to compete, grow, and represent Conway on a big stage!
+
+📺 Stay tuned — a link to watch live will be shared soon! 🚾 🏀
+
+### 2026-12-16 · Conway High School (id 14100759)
+
+🎄 Learning a language means learning a little about the culture, too!
+
+Ms. Wood’s ESL students recently wrapped up their American Culture unit with a little Christmas celebration! Throughout the unit, students explored how cultural traditions and social customs play an important role in communication, helping us better understand one another and connect with others.
+
+And what’s a Christmas celebration without a little crafting? Students made Christmas ornaments and Rudolph necklaces, proving that you’re never too old for a little holiday arts and crafts fun! 🎅🦌
+
+A little culture, a little creativity, and plenty of holiday cheer!
+
+### 2026-12-16 · Conway Public Schools (id 14098714)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

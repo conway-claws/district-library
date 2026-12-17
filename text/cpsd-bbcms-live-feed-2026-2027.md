@@ -886,3 +886,61 @@ These students will participate in an All-Region clinic and perform in a concert
 
 #WeAreCourtway #TeamConway #WeAreWampusCats
 
+### 2026-12-13 · Courtway Middle School (id 14079048)
+
+Holiday Spirit Week starts tomorrow! 🎄❄️ Students AND staff are invited to join in the fun as we count down to Christmas break!
+
+🎄 Monday, Dec. 14 — Grinch Day: Wear green or Grinch gear!
+🎅 Tuesday, Dec. 15 — Santa Hat Day: Break out your favorite Santa hat!
+🧶 Wednesday, Dec. 16 — Cozy Ugly Christmas Sweater Day: Wear your coziest, ugliest Christmas sweater!
+💙 Thursday, Dec. 17 — Winter Formal/Wampus Cat Blue: Dress it up for winter formal or wear your Wampus Cat blue!
+🎁 Friday, Dec. 18 — Christmas Pajama Day: Finish the week in your favorite Christmas PJs!
+
+We can’t wait to see everyone get into the holiday spirit! ❤️💚
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+
+### 2026-12-14 · Courtway Middle School (id 14092523)
+
+We're celebrating our November CMS Students of the Month! 🎉💙🐾
+
+Congratulations to Savion J., Jaxson A., Colton J., Laila R., Kinsley W., and Taryn N.! These students are being recognized for the positive impact they make at Courtway. Whether it's putting forth their best effort, being a good friend, or setting a great example for their classmates, each of them helps make our school a better place!
+
+We are proud of you all and can't wait to see you continue to shine! 💙
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+
+### 2026-12-15 · Conway Public Schools (id 13377602)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Courtway Middle School (id 14104062)
+
+Congratulations to our Courtway Middle School Teacher of the Year for 2027-2028, Ms. Ali York! 💙
+
+Ms. York pours her heart into everything she does at Courtway. From teaching 6th grade social studies and encouraging creativity in her media class to producing our daily announcements, she gives so much of herself to our students and our school.
+
+We are so thankful for the relationships she builds with our students, the creativity she brings to Courtway, and the many ways she goes above and beyond. Her impact extends well beyond the walls of her classroom, and we are incredibly fortunate to have her as part of our CMS family.
+
+Congratulations, Ms. York! We love and appreciate you and are so excited to celebrate this well-deserved honor!
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+
+### 2026-12-16 · Marcelle Goins (id 14111335)
+
+Today's Courtway vs Greenbrier basketball games have been canceled.
+
+### 2026-12-16 · Conway Public Schools (id 14098708)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

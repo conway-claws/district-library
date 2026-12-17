@@ -888,3 +888,110 @@ Thank you for helping make Sallie Cone Preschool merry and bright! 🐾❤️�
 
 #SallieConePreschool #HolidayCheer #MerryAndBright
 
+### 2026-12-11 · Sallie Cone Preschool (id 13989595)
+
+🎄✨ Save the Date! Holiday Dress-Up Days Are Coming! 🎅❤️
+
+We are excited to celebrate the holiday season at Sallie Cone Preschool with a week of festive dress-up days! 🎁❄️
+
+Mark your calendars for December 14–18, 2026, and get ready for some holiday fun! We can't wait to see our little friends join in the celebrations! ❤️
+Dress code still applies, no house shoes, and shoes must have a back. 
+
+Let the holiday fun begin! 🎄☃️💙🐾
+
+Sallie Cone Preschool ❤️
+
+### 2026-12-11 · Sallie Cone Preschool (id 14072227)
+
+💚🎶 Making GREEN choices deserves a celebration! 🎉🪩
+
+Today, our students who made green choices all week got to celebrate with a special dance party in the café! The lights were turned down, the music was turned up, and colorful lights made it a fun-filled celebration! 💃🕺✨
+
+A HUGE thank-you to our school RBT, Mrs. Chitwood, for coming up with this wonderful idea and making it happen! The kids absolutely LOVED it! 💚
+
+We are so proud of our students for making positive choices! Keep shining, Sallie Cone Stars! ⭐🐾
+
+### 2026-12-13 · Sallie Cone Preschool (id 14072322)
+
+🎄🎅 A Friendly Reminder from Sallie Cone Preschool! 🎁✨
+
+Our holiday dress-up days are THIS WEEK! We are looking forward to a fun-filled week of celebrating with our students! ❤️💚
+
+A couple of friendly reminders:
+⭐ Please remember that our regular dress code guidelines still apply during dress-up days.
+⭐ On Friday, house shoes are NOT permitted. Please make sure your child wears appropriate shoes.
+
+Thank you so much for helping us make this week special! We can't wait to celebrate with everyone! 🎄❄️🎁
+
+💙🐾 Happy Holidays from Sallie Cone Preschool! 🐾💙
+
+### 2026-12-14 · Sallie Cone Preschool (id 14086781)
+
+🎄❤️💚 Day 1 of Holiday Dress-Up Days! 💚❤️🎄
+
+It’s Team Grinch vs. Team Santa! 🎅💚 Mrs. Brown’s morning class brought the holiday spirit and showed off their festive team pride! We’re loving all the holiday fun and excitement! 🎄✨
+
+Who are you cheering for… Team Grinch or Team Santa?! 😍🎅💚
+
+#SallieConePreschool #HolidayFun #TeamGrinchVsTeamSanta
+
+### 2026-12-14 · Sallie Cone Preschool (id 14086904)
+
+🤖⚙️ Big ideas and creative minds at work in Mrs. Grantham’s class! 💡✨
+
+Our students are collaborating, planning, using their creativity, and recalling information from The Do Nothing Machine to help them design and build their very own machines! 🛠️📚
+
+So much problem-solving, teamwork, and imagination happening at Sallie Cone! ❤️👏
+
+### 2026-12-15 · Conway Public Schools (id 13377591)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-16 · Sallie Cone Preschool (id 14114006)
+
+🧣❤️ Flannel Day at Sallie Cone Preschool! ❤️🧣
+
+Yesterday we got cozy and showed off our flannel for our holiday dress-up days! 🎄✨ We loved seeing everyone dressed in their festive flannel and joining in on the holiday fun! 🥰
+
+There's nothing better than making sweet memories and celebrating together! ❤️🎅
+
+### 2026-12-16 · Sallie Cone Preschool (id 14114067)
+
+🎄❤️💚 Festive Wear Day was SNOW much fun! ☃️✨
+
+We loved seeing so many of our little ones showing off their holiday spirit today! From festive headbands and pops of red and green to Grinch-inspired outfits, everyone looked absolutely adorable! 💚🎅❤️
+
+Y’all sure know how to bring the holiday cheer! We had SNOW much fun celebrating together! ❄️🎄🥰
+
+#SallieConePreschool #HolidayFun #FestiveWear #MakingMemories
+
+### 2026-12-16 · Sallie Cone Preschool (id 14114124)
+
+More pictures from dress up day Tuesday, flannel or plaid
+
+### 2026-12-16 · Sallie Cone Preschool (id 14119522)
+
+📸🎄 A few more snapshots from our holiday fun at Sallie Cone Preschool! ❤️
+
+We had a blast showing off our flannel for Flannel Day yesterday and bringing all the festive vibes today with our holiday outfits! 🎅💚❤️ From cozy flannel to fun headbands, Grinch gear, and Christmas colors, our kiddos have been bringing the holiday spirit!
+
+We just can't get enough of all this festive fun! So much fun and so many smiles! ☃️✨🎁
+
+### 2026-12-16 · Sallie Cone Preschool (id 14119685)
+
+🎄🧝‍♀️ Looks like we have a special little elf keeping an eye on things at Sallie Cone! 😉 Thanks, Mrs. Johnson, for bringing the Christmas magic! Sitting pretty on the shelf with her NICE list in hand! ❤️🎅 We must be doing something right around here! 😂✨ Spreading a little extra holiday cheer! 🎁❄️
+
+### 2026-12-16 · Conway Public Schools (id 14098697)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+

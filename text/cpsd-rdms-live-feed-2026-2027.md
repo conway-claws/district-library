@@ -1765,3 +1765,156 @@ LET’S GO, WAMPUS CATS! 🐾🎳
 
 Ruth Doyle Girls Basketball hustlers last week were Amie Burton, Finley Franklin, Sophia Jimenez, and Camille McVay.
 
+### 2026-12-11 · Conway Athletics (id 14072248)
+
+Ruth Doyle Girls Basketball  hustlers of the week are  Ellison Charton, Aven Reibe, and Jada Jackson.
+
+### 2026-12-13 · Rachel Fowler (id 14077004)
+
+🎄❤️ Christmas cheer was in the air with our Caring Cats! 🐾
+
+We had such a fun time celebrating the holiday season together! Our students enjoyed some sweet treats, socialized with their friends, and shared in the excitement of Christmas.
+
+The Caring Cats also had the special opportunity to present gifts to our students! 🎁 Seeing the joy and excitement that comes with giving and receiving made our celebration even more special.
+
+We wrapped up our party with a HOLIDAY BRAIN BREAK DANCE-OFF! 💃🕺 There was plenty of music, movement, laughter, and Christmas spirit!
+
+Making memories, building friendships, and celebrating the little moments that make this season so special.
+
+Merry Christmas from our Caring Cats! 🎅🎄🐾❤️
+
+### 2026-12-13 · Rachel Fowler (id 14077087)
+
+Congratulations to the Ruth Doyle Chess Team for an outstanding day at the Conway Tournament! 
+They won five out of nine trophies!!!!
+
+7th Grade
+1st Place: Jacob Z. 
+2nd Place: Elliot S. 
+
+6th Grade
+1st Place: Jaxon M. 
+2nd Place: Beau D. 
+
+5th Grade 
+2nd Place
+
+### 2026-12-13 · Rachel Fowler (id 14076992)
+
+🎄 Get ready to show your Wampus Cat spirit and have some fun heading into Christmas Break! Christmas Spirit Week at Ruth Doyle Middle School runs December 14–17, 2026.
+
+❤️ Monday: Merry & Bright—wear red, green, and bright accessories.
+ 🧝 Tuesday: Santa’s Workshop—dress as Santa, an elf, a reindeer, or a favorite holiday character.
+ 🧶 Wednesday: The Tackier, the Merrier—wear your funniest festive sweater.
+ ☕ Thursday: Cozy Christmas—come in school-appropriate pajamas, flannel, or a cozy holiday outfit.
+
+Which day are you most excited for? Remember, all outfits must follow the school dress code!
+
+### 2026-12-14 · Rachel Fowler (id 14087328)
+
+🎉 Huge congratulations to our Ruth Doyle Junior Beta Club academic competitors! 📚✨
+
+Junior Beta academic competitions challenge students in grades 6–8 to put their knowledge, critical thinking, and dedication to the test against top peers across the state. Through timed, grade-level subject exams covering everything from math and language arts to computer science, world languages, and spelling, these events showcase true academic excellence.
+
+The following students have placed in the top seven in the state for academics and will be advancing to further competition at the Beta State Convention in January:
+
+🏅 Garrett W. – 7th Grade Computer Science
+🏅 Madilyn D. – 6th Grade Health and Physical Education
+🏅 Azalia H. – 7th Grade Health and Physical Education
+🏅 Kim N. – 6th Grade Language Arts
+🏅 Beckett P. – 7th Grade Language Arts
+🏅 Stephanie L. – 6th Grade Math
+🏅 Valentina R. – 6th Grade Spanish
+🏅 Najm A. – 6th Grade Spelling
+
+Placing among the top seven in the state is an incredible accomplishment, and we are so proud of the hard work you’ve put in to represent our school. Best of luck as you prepare for the next round at State in January! 👏💙💛
+
+#JuniorBetaClub #WeAreRDMS #TeamConway
+
+### 2026-12-14 · Rachel Fowler (id 14085345)
+
+🎉 What better way to celebrate achievement, character, and leadership?
+
+Join us for the Ruth Doyle Middle School Junior Beta Induction Ceremony on Wednesday, December 16, 2026, at 6:00 PM in the Ruth Doyle Middle School Cafeteria.
+
+Celebrate our students as they take the Beta Oath and receive their membership cards and pins. We look forward to sharing this special milestone with students and families!
+
+Questions? Contact Mrs. Adolph at adolphd@conwayschools.info
+
+ Hope to see you there!
+#WeAreRDMS #TeamConway
+
+### 2026-12-15 · Conway Public Schools (id 13377603)
+
+Happy National Athletic Directors Day! Today we are honoring our outstanding Athletic Directors, Greg Hughes and Marcelle Goins.
+
+From organizing schedules and managing facilities to supporting our student-athletes and coaches, Greg and Marcelle work relentlessly behind the scenes to keep our athletic programs running at a championship level. Thank you both for your leadership and dedication to Team Conway! 🏈🏀👟
+
+#WeAreWampusCats #TeamConway #ChampionsForKids
+
+### 2026-12-15 · Rachel Fowler (id 14105270)
+
+🎉 Please join us in congratulating the 2027–2028 Ruth Doyle Middle School Teacher of the Year: 5th Grade Math teacher, Denise Dacus! 🎉
+
+Mrs. Dacus is exceptionally dedicated to her students, her profession, and continually growing as an educator. What makes her so incredible in the classroom is her constant reflection on her practice—always looking for new ways to teach math concepts so that every student truly grasps the material.
+
+An extremely hard worker who consistently goes above and beyond, she often stays late each day to make sure her kids have everything they need to succeed. That genuine care makes a lasting impact, with former students frequently sharing how much she meant to them. Beyond her classroom, Mrs. Dacus is a selfless, supportive teammate and a wonderful mentor to both her colleagues and her interns.
+
+Mrs. Dacus was joined by her husband, in person, and her two daughters on FaceTime when she found out she had won Teacher of the Year! 💙
+
+Help us celebrate Denise Dacus for this well-deserved honor! 👏🍎✨
+#WeAreRDMS #TeacherOfTheYear #TeamConway
+
+### 2026-12-15 · Rachel Fowler (id 14105435)
+
+🎄✨ A HUGE THANK YOU to our amazing community sponsors! ✨🎄
+
+The 2nd Annual Jingle & Mingle at Ruth Doyle Middle School wouldn’t have been possible without the generosity of our incredible local businesses. Thank you for supporting our school, our students, and our community this holiday season!
+
+Please join us in thanking and supporting these wonderful sponsors:
+🎁 Bell Urban Farm Stand
+🎁 Chick-fil-A West Conway
+🎁 Plant Outlet
+🎁 Maggie's Cookies
+🎁 THINK Coffee
+🎁 The Patio
+🎁 Big Bad Breakfast
+🎁 Pasta Grill
+🎁 Buff City Soap
+🎁 US Pizza
+🎁 The Kitchen Store
+🎁 Conway Bowl
+🎁 Cinemark
+🎁 The Secret Nook
+🎁 Brick and Forge
+🎁 Stoby's
+🎁 Maverick
+🎁 The Cat Cafe
+🎁 Tommy’s Car Wash
+🎁 Roll and Play
+🎁 Bell and Sward
+
+We are so grateful to live in a community that shows up for our kids! ❤️💚
+
+#WeAreRDMS #TeamConway #Jingle&Mingle
+
+### 2026-12-16 · Rachel Fowler (id 14110858)
+
+🎉 Great behavior deserves a celebration! Friday, December 18, we will celebrate students’ positive choices and the end of a great semester with our 1st Semester Bash!
+
+They will have three exciting rotations: 🏆Reindeer Games in the gym, 🎬movies in the classrooms, and 🎄Christmas parties. 
+
+Concessions will be available during Reindeer Games, so students should bring money if they plan to buy a treat. 
+
+Please note: students will not be allowed to call home for money.
+
+### 2026-12-16 · Conway Public Schools (id 14098709)
+
+Mark your calendars, Wampus Cats! 📅❄️ 
+
+Conway Public Schools will be closed for Holiday Break from Monday, December 21, 2026, through Monday, January 4, 2027.   
+
+Students will return to class on Tuesday, January 5, 2027. We hope all of our students, staff, and families enjoy a safe, restful, and joyful holiday season! 🎄✨   
+
+#WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
+
