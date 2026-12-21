@@ -11,11 +11,11 @@ drive_kind:
 rights: public-web
 text: text/cpsd-board-meeting-stream-2023-06-13.md
 retrieved: 2026-08-09
-verified: 2026-12-15
+verified: 2026-12-21
 status: current
 tags: [school-board, meeting-stream]
 date: 2023-06-13
-last_check: 2026-12-15
+last_check: 2026-12-21
 fail_since:
 fail_reason:
 ---

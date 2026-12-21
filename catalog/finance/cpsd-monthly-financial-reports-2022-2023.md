@@ -11,10 +11,10 @@ drive_kind: folder
 rights: public-record
 text:
 retrieved:
-verified: 2026-12-15
+verified: 2026-12-21
 status: current
 tags: [finance, monthly-financial-reports, 2022-2023]
-last_check: 2026-12-15
+last_check: 2026-12-21
 fail_since:
 fail_reason:
 ---

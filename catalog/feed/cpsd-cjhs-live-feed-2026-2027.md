@@ -11,10 +11,10 @@ drive_kind:
 rights: public-web
 text: text/cpsd-cjhs-live-feed-2026-2027.md
 retrieved: 2026-12-17
-verified: 2026-12-15
+verified: 2026-12-21
 status: current
 tags: [live-feed, 2026-2027]
-last_check: 2026-12-15
+last_check: 2026-12-21
 fail_since:
 fail_reason:
 ---
