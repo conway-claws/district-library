@@ -4842,3 +4842,109 @@ Students will return to class on Tuesday, January 5, 2027. We hope all of our st
 
 #WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
 
+### 2026-12-17 · Conway Athletics (id 14128743)
+
+📚 EXCELLENCE ON AND OFF THE COURT!
+
+Our Lady Cat Basketball Team finished the fall semester with an impressive 3.5 TEAM GPA, with six student-athletes earning a 4.0!
+
+🌟 Kylie Johnson
+🌟 Nicole Jones
+🌟 De’Asia Neal
+🌟 Bailey Scott
+🌟 Imani Johnson
+🌟 Karma Sampson
+
+We are proud of our Lady Cats for their commitment to excellence in the classroom and on the court. Being a student comes first, and these young ladies continue to represent our program well! 🚾 🏀
+
+### 2026-12-17 · Conway Public Schools (id 14134066)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-17 · Conway High School (id 14102544)
+
+🎻 Learning goes beyond the notes on the page!
+
+CHS Orchestra students had two special learning opportunities last week, welcoming two outstanding music educators! On Thursday, Dr. Jessica Morel, Head of Orchestral Activities at the University of Arkansas, visited campus to work directly with our orchestra students. On Friday, Dr. Erik Heine, Chair of the Honors College at Oklahoma City University and author of the definitive guide to the How to Train Your Dragon film music, joined the students virtually to explore film scoring and the music from the franchise. Students will bring that music to life during their January concert!
+
+Opportunities to learn from accomplished educators, explore music from new perspectives, and make connections beyond our own classrooms are what make experiences like these so meaningful. Through partnerships like these, our students benefit from innovative educational opportunities while strengthening the community relationships that help make learning richer. We're grateful to Dr. Morel and Dr. Heine for sharing their time and expertise with our Wampus Cats!
+
+### 2026-12-18 · Conway High School (id 14141427)
+
+🎄 A little holiday magic, served one delicious bite at a time!
+
+A heartfelt thank-you to all of our generous donors and volunteers who made sure Conway High School teachers and staff were treated to a beautiful holiday grazing table Wednesday! Your kindness is a wonderful reminder that our school is surrounded by a community that cares and loves finding ways to make this season a little brighter.
+
+And a special holiday shoutout to our Beta Club volunteers who stepped up to serve their teachers! They weren’t required to be here, but they showed up with big smiles and willing hands, ready to replenish, restock, and make sure everyone found something they loved. ❤️
+
+These girls are a gift to our school community and a reminder of what this season—and this work—is all about: showing up for one another. We are so grateful for them!
+
+### 2026-12-18 · Conway High School (id 14141809)
+
+🎶 Congratulations to CHS band director Mr. Nathan Cunningham on being named Conway High School’s Teacher of the Month!
+
+The impact of a great teacher reaches far beyond the classroom, and the words shared about Mr. Cunningham are a testament to just how much he means to his students and their families. From building confidence and instilling a strong work ethic to helping every musician grow, he creates an environment where students feel included, supported, and encouraged to be their best.
+
+His dedication to his students, passion for music, and commitment to building meaningful relationships make a lasting difference in the lives of the young people he teaches. Whether they're making music together or carrying the lessons they've learned into the future, his influence stays with them long after they leave the band room.
+
+Congratulations, Mr. Cunningham! Thank you for the countless ways you make a difference in the lives of our Wampus Cats! 💙🐾
+
+#WampusCatPride #TeacherOfTheMonth #MakingADifference
+
+### 2026-12-18 · Conway High School (id 14142177)
+
+👏 Help us congratulate Mr. Rodney Jackson, Conway High School’s December Employee of the Month!
+
+A clean, welcoming school takes a lot of hard work behind the scenes, and Mr. Jackson takes pride in making sure our campus looks its best. His dedication to his work and the care he puts into keeping our school in great shape do not go unnoticed. 
+We're grateful for all you do, Mr. Jackson! Thank you for helping make CHS a great place for our students and staff every day! 💙🐾
+
+#WampusPride #EmployeeOfTheMonth #BehindTheScenes
+
+### 2026-12-18 · Conway High School (id 14124339)
+
+🎄 Building brighter futures and spreading Christmas cheer! 🎄
+
+From hands-on learning and creative problem-solving to developing real-world skills and preparing students for their futures, our CTE family is passionate about what we do. But we also know how to have a little fun along the way!
+
+The Conway High School Career and Technical Education Department wishes our students, families, colleagues, and community a very Merry Christmas and a joyful holiday season!
+
+May your holidays be filled with laughter, love, and well-deserved rest. We look forward to another year of learning, creating, and building brighter futures together! 💙
+
+#ConwayHighSchool #CTE #CareerAndTechnicalEducation #BuildingBrighterFutures #WampusCats #MerryChristmas #CTEFamily
+
+### 2026-12-18 · Conway High School (id 14130070)
+
+The CHS English Department is wishing everyone a holiday season filled with peace, joy, and, of course, proper punctuation. 😉
+
+Season's greetings from our English teachers! May your holidays be merry, your sentences be complete, and your commas always be in the right place. 🎄
+
+### 2026-12-18 · Conway Athletics (id 14150963)
+
+SAVE THE DATE 📅 
+
+ONCE A LADY CAT, ALWAYS A LADY CAT. 💙
+
+Calling all former Conway Lady Cat basketball players! Join us for Alumni Night as we celebrate the history, tradition, and legacy of Lady Cat Basketball.
+
+From generation to generation, our program has been built by incredible women who proudly wore the Conway jersey. We want to welcome you back, reconnect with former teammates, and celebrate the impact you’ve made on our program.
+
+📅 January 26th
+⏰ 6:00 PM
+📍 Buzz Bolding Arena
+
+Help us reach Lady Cat alumni from every generation by sharing this post and tagging former Lady Cat basketball players in the comments!
+
+We can’t wait to welcome you home! 🚾🏀
+
+### 2026-12-19 · Conway Athletics (id 14153376)
+
+Conway Wrestling's First Ever Bring the Hammer winners are Dexter Francis and Zulema Mendoza!
+
+### 2026-12-19 · Conway Athletics (id 14153394)
+
+These Lady Cat Wrestlers went to the hardest tournament in the state, Bring the Hammer at Cabot, and walked away with 3rd! Incredible achievement as there are 31 teams from across the US over a grueling 2 days!
+
+### 2026-12-21 · Conway Athletics (id 14103033)
+
+IT'S CHRISTMAS BREAK!!! Please enjoy friends and family. Happy Holidays!
+

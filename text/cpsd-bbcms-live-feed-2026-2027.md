@@ -944,3 +944,31 @@ Students will return to class on Tuesday, January 5, 2027. We hope all of our st
 
 #WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
 
+### 2026-12-17 · Conway Public Schools (id 14134061)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-18 · Courtway Middle School (id 14143581)
+
+Congratulations to our November Teacher of the Month, Ms. Wilcox! 🎉💙🐾
+
+Ms. Wilcox brings so much to her 5th grade math classroom! She works hard to help her students build confidence, tackle challenges, and discover what they can accomplish. We appreciate the patience, encouragement, and dedication she brings to Courtway every day!
+
+We are lucky to have Ms. Wilcox on our team! Thank you for all you do for our students!
+
+A special thank you to Sonic for sponsoring our Teacher of the Month and helping us celebrate our wonderful teachers! 💙
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+
+### 2026-12-18 · Courtway Middle School (id 14144249)
+
+Congratulations to our November Employee of the Month, Ms. Burnett! 🎉💙🐾
+
+As one of our reading interventionists, Ms. Burnett works hard to help students strengthen their reading skills and build confidence along the way! She celebrates their progress, encourages them through challenges, and helps them recognize just how much they can accomplish. We appreciate the patience, dedication, and care she brings to our students every day!
+
+We are so thankful to have Ms. Burnett at Courtway! Congratulations on this well-deserved recognition!
+
+A special thank you to The Misty Givens Agency for sponsoring our Employee of the Month and helping us recognize our amazing staff! 💙
+
+#WeAreCourtway #TeamConway #WeAreWampusCats
+

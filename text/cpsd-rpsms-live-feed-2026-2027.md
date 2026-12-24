@@ -1378,3 +1378,34 @@ Students will return to class on Tuesday, January 5, 2027. We hope all of our st
 
 #WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
 
+### 2026-12-17 · Conway Public Schools (id 14134063)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-17 · Angel Moix (id 14104252)
+
+🎉 Huge congratulations to our wonderful Cafeteria Manager, Briah Callahan, on being selected as the Horace Mann Staff Member of the Month by Misty Givens! 
+
+🍎 Lunchtime is about so much more than just good food—Ms. Briah makes sure every single student is well-fed, while also serving up endless smiles, warmth, and joy every single day. She truly makes our cafeteria the happiest place in the school! Thank you for nourishing our students' bodies and hearts, Briah! 
+
+👏❤️ Tray by tray, smile by smile, you make a difference!
+#WeAreSimon #SimonStrong #RaisingTheStandard
+
+### 2026-12-20 · Angel Moix (id 14104505)
+
+What an incredible way to celebrate our first semester!! 🎉👏Today, we came together as a school community to recognize our amazing Students, Teachers, and Staff of the Month. Your dedication, positivity, and hard work make our school shine every single day!A huge thank you to our special guest speaker, Col. William Phillips II of the U.S. Army, for sharing an inspiring message with our students. Col. Phillips reminded us all of the power of living up to the Simon Standard - Work Hard, Aim High, and Show Respect - not just in the classroom, but in every aspect of life.Congratulations to all of our honorees! Keep reaching for greatness!#WeAreSimon #RaisingTheStandard #SimonStrong
+
+### 2026-12-21 · Angel Moix (id 14115886)
+
+Happy Holidays & Winter Break from Simon Middle School! ❄️✨
+
+As we wrap up a wonderful semester, we want to thank our amazing students, families, and community for making Simon Middle School such a special place to learn and grow.
+
+We hope your winter break is filled with cozy moments, laughter, good health, and plenty of time to rest and recharge with the people you love most. Stay warm, stay safe, and enjoy every moment of this well-deserved break!
+
+We can’t wait to welcome everyone back in the New Year! 💙
+
+Warmest wishes,
+
+The Simon Middle School Staff
+

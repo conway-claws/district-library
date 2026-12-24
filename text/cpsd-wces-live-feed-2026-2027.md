@@ -1976,3 +1976,23 @@ Students will return to class on Tuesday, January 5, 2027. We hope all of our st
 
 #WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
 
+### 2026-12-17 · Conway Public Schools (id 14134053)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-17 · Jenna Havlik (id 14137193)
+
+This week our AMAZING PTO treated our teachers and staff to a cookie extravaganza, custom cakes by B’s Cakes and a trail mix bar! WE ARE SO THANKFUL for such an amazing and supportive PTO and WCE community!
+
+### 2026-12-17 · Jenna Havlik (id 14137378)
+
+Mr. Smith's class had a very special guest reader, Mr. Smith's mom, Mrs. Smith! She read the book Night Tree and made bird feeder ornaments with the Lionhearts! What a special time!!
+
+### 2026-12-18 · Jenna Havlik (id 14151677)
+
+We can’t let National Twin Day pass by without showing off how many TWINS we have at WCE this year!! 🩵👯‍♀️🩵
+
+### 2026-12-20 · Jenna Havlik (id 14153613)
+
+Solve the room with Christmas math in second grade!
+

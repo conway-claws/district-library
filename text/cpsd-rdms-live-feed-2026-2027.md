@@ -1918,3 +1918,96 @@ Students will return to class on Tuesday, January 5, 2027. We hope all of our st
 
 #WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
 
+### 2026-12-17 · Rachel Fowler (id 14130188)
+
+💚🎄 SOMETHING GRINCHY IS BREWING! 🎄💚
+
+Mrs. Willcutt and Mrs. Daniel’s classes celebrated Christmas Character Day by whipping up a batch of festive Grinch Punch! 💚
+
+We combined lime sherbet, ginger ale, and sliced strawberries to create a fun, fizzy, Grinch-inspired holiday treat! 🍓🥤
+
+We also had the pleasure of sharing some Grinchy goodness with a few special members of our school family — our office staff and Coach Carroll! We love spreading Christmas cheer and making sweet memories along the way!
+
+After all, even the Grinch’s heart can grow a few sizes with a little holiday fun! 💚🎅
+
+#WeAreRDMS #TeamConway
+
+### 2026-12-17 · Rachel Fowler (id 14133899)
+
+🎄🍪 Sweet Treats & Christmas Cheer! 🍪🎄
+
+Our students got into the Christmas spirit by making sugar cookies with frosting! ❤️
+
+Using a visual recipe, students followed each step, mixed the ingredients, and shaped their own cookies. Once the cookies cooled, the fun continued as they mixed food coloring into vanilla frosting and decorated their creations!
+
+From following directions and practicing kitchen skills to mixing, creating, and expressing their creativity, our students had a blast!
+
+So many colorful, festive, and creative cookies! We love making memories (and sweet treats!) during the most wonderful time of the year! 🎅🏼✨
+
+#WeAreRDMS #TeamConway
+
+### 2026-12-17 · Conway Public Schools (id 14134062)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-17 · Rachel Fowler (id 14135656)
+
+What does patriotism mean to you? 🇺🇸
+
+The VFW’s nationwide Patriot’s Pen essay contest invites students in grades 6–8 to share their thoughts on an annual patriotic theme while building their writing skills. Students compete for awards and prizes, with more than $1.2 million awarded across all contest levels each year.
+
+Congratulations to RDMS student Amaya G., who earned 2nd place and a $75 prize for her essay on “What Is Patriotism to Me?” 🎉
+
+Join us in celebrating Amaya’s achievement!
+
+#WeAreRDMS #TeamConway
+
+### 2026-12-17 · Rachel Fowler (id 14135799)
+
+🎄What a wonderful way to celebrate the season! 🎶 
+
+🎤🎻🎷Congratulations to our 6th- and 7th-grade choir, orchestra, and band students on successful holiday concerts. We’re so proud of all your hard work! 
+
+#WeAreRDMS #TeamConway
+
+### 2026-12-17 · Rachel Fowler (id 14136829)
+
+What’s more festive than carols in three languages? 🎶 
+
+Our GT 5th graders spread holiday cheer through the school with songs in French, German, and Spanish, while the Connection Crew treated our teachers to a little extra joy. 
+
+#WeAreRDMS #TeamConway
+
+### 2026-12-17 · Erika Easley (id 14136644)
+
+A huge THANK YOU to our amazing RDMS PTO for preparing such a fantastic meal for our staff! ❤️
+
+We appreciate the time, effort, and love that went into making us feel so special. What a wonderful treat during this busy holiday season!
+
+We are incredibly grateful for a PTO that continually pours into our school and takes such good care of our staff. Thank you for filling our bellies and our hearts!
+
+### 2026-12-18 · Rachel Fowler (id 14143571)
+
+🎉 Huge congratulations to Mr. Martinazzi, our Ruth Doyle Middle School Mini-Grant for Campus Innovation recipient! 🎉
+
+Earlier this semester, CPSD employees were invited to pitch creative ideas to boost innovative instruction, student engagement, and campus culture. This week, teachers were awarded funding to bring those ideas to life! 💡🍎
+
+A massive thank you to our Human Resources, Finance, and Legal teams for making this possible. By dedicating funds from their own departmental budgets, they are investing directly back into our classrooms and staff. That is what #TeamConway is all about—working together to put our students first! 💙🐾
+
+#WeAreRDMS  #CampusInnovation #StudentSuccess
+
+### 2026-12-18 · Rachel Fowler (id 14114380)
+
+RDMS Families,
+
+As we wrap up the first semester and head into Winter Break, we just wanted to take a moment to say thank you. This has been a great first half of the school year at Ruth Doyle Middle School, and we couldn't do it without your support.
+
+Whether you were cheering from the stands, volunteering at events, helping with homework around the kitchen table, or partnering with our teachers to keep your child on track, your support makes a lasting difference. We are fortunate to have such a supportive community standing behind our students and staff every single day.
+
+We recognize the privilege we have of spending so many of your child’s daylight hours with them. That responsibility is something we never take lightly. Your students get to share those hours with some of the best teachers you can find. When you combine a supportive community, engaged families, dedicated teachers, and incredible students, you get something truly special. We have something special at RDMS, and it takes all of us to make it that way.
+
+We hope you and your family get to slow down, enjoy a restful break, and make some great memories together over the holidays. We look forward to welcoming our students back in January ready for a strong second semester.
+
+Thank you for all you do…They’re Worth It!
+-Your RDMS Faculty and Staff
+

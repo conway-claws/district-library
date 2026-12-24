@@ -995,3 +995,74 @@ Students will return to class on Tuesday, January 5, 2027. We hope all of our st
 
 #WeAreWampusCats #TeamConway #ConwayPublicSchools #HolidayBreak
 
+### 2026-12-17 · Sallie Cone Preschool (id 14128848)
+
+🧶🎄 Ugly or Cute Sweater Day at Sallie Cone Preschool! ❤️💚
+Today our friends showed off their festive sweaters, and we saw some that were both ugly AND cute! 😂🎅 We even had a few friends who matched in their sweaters! 👯‍♀️❤️
+So much holiday spirit and so many smiles! We are loving all the festive fun this week! 🎄✨
+#SallieConePreschool #UglyOrCuteSweaterDay #HolidayFun #MakingMemories ❤️💚
+
+### 2026-12-17 · Conway Public Schools (id 14134051)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-17 · Sallie Cone Preschool (id 14134655)
+
+🏠🍬 Sweet holiday fun in Mrs. Cox’s class! 🎄❤️
+
+Our students had a blast decorating their very own gingerbread houses! They enjoyed coloring, gluing, and adding their own special decorative touches to make each house unique. ✨🍭
+
+So much creativity, fine motor practice, and holiday cheer all in one sweet activity! 🎅🏼❤️
+
+#SallieConePreschool #GingerbreadFun #HolidayMagic
+
+### 2026-12-17 · Sallie Cone Preschool (id 14134711)
+
+😂🤫 Looks like someone caught our elves in a silly situation! 🧝‍♂️🎄 Mrs. Mar and Ms. Walker’s class elves decided to sneak onto their backs today with one very important message… SHHHH! 🤫😂
+
+One of our friends was quite surprised to discover their silly little surprise! 👀❤️ These elves sure know how to keep us laughing! 
+
+Oh, the mischief they get into! 🎅✨🤣 #ElfMischief #HolidayFun #SallieConePreschool
+
+### 2026-12-18 · Sallie Cone Preschool (id 14149066)
+
+💚🎄 Way to go, friends!! 🎉
+
+Our friends who made GREEN CHOICES all week earned a special treat today! 🌟 They got to relax, watch Frosty the Snowman ☃️❄️, and enjoy some yummy popcorn! 🍿🎬
+
+We are SO proud of our friends for making great choices, showing kindness, and working hard all week! Keep up the amazing work, friends! 💚👏
+
+#GreenChoices #SallieConePreschool #WayToGo 🌟
+
+### 2026-12-18 · Sallie Cone Preschool (id 14149177)
+
+🎄🎅 Holiday Dress-Up Day Fun! ❤️✨
+
+Our friends brought the holiday cheer in their cozy holiday pajamas AND their ugly or cute Christmas sweaters! 🎁🎄 We had so many festive outfits, fun patterns, and even some matching sweaters! 🥰
+
+We are having SNOW much fun celebrating the holidays at Sallie Cone Preschool! ☃️❤️💚
+
+#SallieConePreschool #HolidayDressUp #PajamaDay #ChristmasCheer
+
+### 2026-12-18 · Sallie Cone Preschool (id 14149941)
+
+❤️✨ We are feeling EXTRA loved today! ✨❤️
+
+Our amazing admin team spoiled us with a delicious catered lunch from Pasta Grill 🍝😋 AND a fun Hat Bar where we each got to create our very own custom hat! 🤠🧢 What a special treat!
+
+Thank you so much to our wonderful admin team for making us feel appreciated, supported, and loved! We are so grateful for all you do for us! 🥰❤️
+
+A little extra love goes a LONG way! 💕🎄
+
+### 2026-12-18 · Sallie Cone Preschool (id 14150012)
+
+🎄✨ Happy Holidays from Sallie Cone Preschool! ❤️🎅
+
+We hope everyone enjoys this special time of year! May your holidays be filled with time to relax, make memories, spend time with family and friends, and enjoy all the magic of the season. 🎁❄️
+
+We have loved celebrating and learning alongside your little ones, and we can't wait to see everyone back on January 5, 2027! 🥰
+
+Wishing all of our Sallie Cone families a safe, happy, and magical holiday season! ❤️🎄
+
+Happy Holidays! ✨
+

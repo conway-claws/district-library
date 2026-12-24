@@ -1641,3 +1641,43 @@ All decked out in green with smiles ear to ear—these sweet (and slightly misch
 
 #JuliaLeeMoore #WeAreJLM #GrinchDay
 
+### 2026-12-17 · Conway Public Schools (id 14134057)
+
+💙 CPSD Families! Come see us TOMORROW, Friday, December 18, from 10 a.m. to noon at the Conway High School Roundabout for our CATS in Community Food Distribution!This distribution is intended to support CPSD families who may need additional food and resources during the December holiday break. Food boxes will be distributed on a first-come, first-served basis while supplies last or until noon.🚗 Please review the map provided for the designated traffic flow to help us keep traffic from backing up onto Prince Street. All vehicles should enter the CHS Roundabout from the Arena entrance off Western Street.CATS in Community is dedicated to supporting our school families by providing food and resources to those in need. A heartfelt THANK YOU to everyone who donated and helped make this food distribution possible! Because of your generosity, we can help make this holiday break a little brighter for our Wampus Cat families! 💙Thank you for showing what it means to be a Wampus Cat and a champion for our community!#WeAreCPSD #WeAreConway #TeamConway #ChampionsforKids
+
+### 2026-12-18 · Julia Lee Moore Elementary (id 14133022)
+
+Keeping the hallway merry, bright, and extra festive! 🎁❤️
+
+#JuliaLeeMoore #WeAreJLM #UglySweaterDay
+
+### 2026-12-18 · Julia Lee Moore Elementary (id 14139381)
+
+We are so grateful to the Conway High School Orchestra for taking the time to visit and perform for our students! It made our day even brighter getting to welcome back a few of our former students. Thank you for sharing your incredible talent and spreading some holiday joy around our school. 🎻❤️
+
+#JuliaLeeMoore #WeAreJLM #ConwayHighSchoolOrchestra
+
+### 2026-12-18 · Julia Lee Moore Elementary (id 14142196)
+
+A HUGE thank you to our amazing JLM community for turning empathy into action! ❤️🥫 Because of your generosity during our food drive, our school food pantry and local pantries will be stocked to help families in need!
+
+#JuliaLeeMoore #WeAreJLM  #ThankYou
+
+### 2026-12-18 · Julia Lee Moore Elementary (id 14146785)
+
+Living our best life this Pajama Day! 🧸💤
+
+#JuliaLeeMoore #WeAreJLM #PajamaDay
+
+### 2026-12-18 · Julia Lee Moore Elementary (id 14150610)
+
+We are so grateful to Misty Givens Agency, LLC for stopping by and treating our staff to Travelin' Tom’s Coffee today! Thank you for being such a generous and supportive part of our community! ☕
+
+#JuliaLeeMoore #WeAreJLM #ThankYou
+
+### 2026-12-21 · Julia Lee Moore Elementary (id 14141331)
+
+We are so grateful for these wonderful guest readers who stopped by to visit 3rd grade! Our students loved getting to listen to fun holiday stories together. 📚❤️
+
+#JuliaLeeMoore #WeAreJLM #ThirdGrade
+
