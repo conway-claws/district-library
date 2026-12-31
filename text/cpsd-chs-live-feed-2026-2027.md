@@ -4948,3 +4948,145 @@ These Lady Cat Wrestlers went to the hardest tournament in the state, Bring the 
 
 IT'S CHRISTMAS BREAK!!! Please enjoy friends and family. Happy Holidays!
 
+### 2026-12-28 · Conway Athletics (id 14103433)
+
+Ready to get out of the house? We can help! Here are a few opportunities to get out and support our student athletes! Good luck and be safe!
+
+### 2026-12-28 · Conway Athletics (id 14174389)
+
+IT’S GAMEDAY IN TEXAS! 🏀🔥
+
+The Lady Cats tip off the 76th Annual Sandra Meadows Classic today in Duncanville, TX!
+
+🆚 Weiss, TX 
+
+⏰ 1:00 PM
+
+📻 Kat Country 98.9/92.5 FM with JR Runyon & Eric King LIVE courtside!
+
+📺 Watch live: https://fan.hudl.com/usa/ar/conway/organization/8644/conway-high-school/watch?b=QnJvYWRjYXN0NTExMDU3NQ==
+
+Tune in and cheer on your Lady Cats from back home! 🚾🏀
+
+### 2026-12-28 · Conway Athletics (id 14175034)
+
+DOWN 11. NEVER BACKED DOWN. 🚾🏀
+
+The Lady Cats showed grit, resilience and heart, battling back to defeat Weiss (TX) 56-54 in a thriller at the Sandra Meadows Classic!
+
+On to the next one!
+
+🏀 Winner of Wakeland (TX)/Huntington (LA)
+
+⏰ Tonight | 8:30 PM
+
+### 2026-12-28 · Conway Athletics (id 14175309)
+
+🚨 𝐆𝐀𝐌𝐄𝐃𝐀𝐘 | 𝐑𝐎𝐔𝐍𝐃 𝟐 🚨
+
+One down. Back to business. 😤
+After a gritty comeback win over Weiss, the Lady Cats are back on the hardwood tonight at the Sandra Meadows Classic! 🚾🏀
+
+🏀 Conway vs. Wakeland (TX)
+
+⏰ 8:30 PM
+
+📍 Duncanville, TX
+
+📻 Kat Country 98.9/92.5 FM with JR Runyon & Eric King live courtside!
+
+📺 Watch live: https://fan.hudl.com/usa/ar/conway/organization/8644/conway-high-school/watch?b=QnJvYWRjYXN0NTE4MDM5Nw==
+
+### 2026-12-28 · Conway Athletics (id 14175464)
+
+2️⃣ GAMES. 2️⃣ WINS.
+
+The Lady Cats close out Day 1 of the Sandra Meadows Classic with a 49-39 victory over Wakeland, TX!
+
+2 tough Texas opponents. 2 big wins.🚾🏀
+
+### 2026-12-29 · Conway Athletics (id 14176470)
+
+🏀 GAMEDAY | SANDRA MEADOWS CLASSIC
+
+After going 2-0 yesterday, the Lady Cats are back in action today against Orange Lutheran (CA)! 🚾🏀
+
+🆚 Orange Lutheran, CA
+
+⏰ 1:30 PM
+
+📍 Duncanville, TX
+
+📻 Kat Country 98.9/92.5 FM with JR Runyon & Eric King live courtside!
+
+📺 Watch live: https://fan.hudl.com/usa/ar/conway/organization/8644/conway-high-school/watch?b=QnJvYWRjYXN0NTE4NDQ3NQ==
+
+### 2026-12-29 · Conway Athletics (id 14177133)
+
+SEMIFINALS BOUND! 🚾🏀
+
+The Lady Cats defeat Lutheran (CA) 58-52 to advance to the semifinals of the Sandra Meadows Classic!
+
+The Lady Cats are 3-0 in tournament play and aren’t done yet!
+
+🏀 Semifinals
+
+📅 Wednesday, December 30
+
+⏰ 10:30 AM
+
+Keep it rolling, Lady Cats!
+
+### 2026-12-29 · Conway Athletics (id 14177523)
+
+WELCOME TO THE 1,000 POINT CLUB! 💪🏾
+
+Congratulations to junior, guard Kylie Johnson on reaching 1,000 career points as a Conway Lady Cat! 🚾🏀
+
+A milestone that reflects her hard work, dedication, and commitment to the game. We are incredibly proud of you, KylieJo, and the best is still to come!
+
+1,000 points and counting! 🔥
+
+### 2026-12-30 · Conway Athletics (id 14178324)
+
+32 TEAMS. FINAL FOUR. 😤🏀
+
+The Lady Cats are 3-0 at the Sandra Meadows Classic and have advanced to the semifinals of the 32-team tournament! They take on Duncanville, TX, this morning with a trip to the championship on the line. 🚾🏀
+
+🆚 Duncanville, TX
+
+⏰ 10:30 AM
+
+🏆 Sandra Meadows Classic | Semifinals
+
+### 2026-12-30 · Conway Athletics (id 14179003)
+
+🥉 3RD PLACE | SANDRA MEADOWS CLASSIC
+
+Out of 32 teams, the Conway Lady Cats are bringing home a third-place finish from Duncanville, Texas!
+
+Proud of the toughness, resilience, and fight this group displayed against some outstanding competition. A great experience for our team as we continue to grow and prepare for conference play.
+
+Way to represent Conway and the state of Arkansas! 🚾🏀
+
+### 2026-12-30 · Conway Athletics (id 14179011)
+
+🏅 SANDRA MEADOWS CLASSIC
+ALL-TOURNAMENT TEAM
+
+KYLIE JOHNSON
+Junior | Guard
+
+NICOLE JONES
+Sophomore | Guard
+
+Congratulations on earning All-Tournament honors! 🚾🏀
+
+### 2026-12-30 · Conway Athletics (id 14179564)
+
+Conway Wrestling goes to Diamond State at Har-Ber High competing against teams from Arkansas, Oklahoma, Missouri, and Tennessee. Mason Earnhart, Dexter Francis, Talia Davis, Ma'Kenna Williams, and Brandi Russel come home with 3rd place finishes. Piper Schenebeck comes home with 2nd. But Zulema Mendoza and Cora Babb come home as 2026 Diamond State Champions!
+
+### 2026-12-30 · Conway Athletics (id 14179752)
+
+Lady Cat Wrestling has had an amazing Christmas Break. They went to the hardest two In-State tournaments and finished 3rd in both. This is the highest placement from them in program history. At Bring the Hammer in Cabot, there were 30 teams. At Diamond State there were 27. Each tournament featured teams from across the Southeast and Midwest states. These ladies are earning respect regionally! Expect more first in the program's history in next couple of weeks!
+

@@ -10,7 +10,7 @@ drive_id:
 drive_kind:
 rights: public-web
 text: text/cpsd-chs-live-feed-2026-2027.md
-retrieved: 2026-12-24
+retrieved: 2026-12-31
 verified: 2026-12-28
 status: current
 tags: [live-feed, 2026-2027]

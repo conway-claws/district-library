@@ -1409,3 +1409,40 @@ Warmest wishes,
 
 The Simon Middle School Staff
 
+### 2026-12-26 · Angel Moix (id 14105467)
+
+We had an incredible night at Simon Middle School on December 8! We would like to thank all of our students, families, and dedicated staff who joined us for our Reading Around the World Literacy Night. From exploring different cultures and diving into fun literacy activities to browsing the Book Fair and winning door prizes, your energy and enthusiasm made the evening a massive success!Thank you again for helping us foster a love of reading in our school community. If you missed it, we hope to see you for the next one!#WeAreSimon #RaisingTheStandard #SimonStrong
+
+### 2026-12-28 · Angel Moix (id 14115731)
+
+Congratulations to our Simon Middle School chess players for an impressive showing at the District Chess Competition! ♟️🏆
+
+We are so proud of everyone who competed, focused, and represented our school with great sportsmanship. Here is how our students placed across each division:
+
+5th Grade Division
+Chance S. – 3rd Place
+Iris M. – 11th Place
+
+6th Grade Division
+Milo S. – 3rd Place
+Oliver L. – 4th Place
+Liam F. – 5th Place
+Harry P. – 9th Place
+
+7th Grade Division
+Jax S. – 3rd Place
+Titus T. – 4th Place
+Chesney B. – 7th Place
+Regee G. – 11th Place
+
+Way to go, Simon Middle School! 👏🎉
+
+#WeAreSimon #SimonStrong #RaisingTheStandard
+
+### 2026-12-30 · Angel Moix (id 14148934)
+
+Nothing gets you into the holiday spirit quite like live music! 🎺🎻🎤Thank you to every family member who came out to cheer on our orchestra, band, and choir at our holiday concert. Watching our students light up the stage—and seeing your smiling faces in the audience—made it a night to remember. Happy holidays from our musical family to yours! ❄️🎵
+
+
+#WeAreSimon #SimonStrong #RaisingTheStandard
+
